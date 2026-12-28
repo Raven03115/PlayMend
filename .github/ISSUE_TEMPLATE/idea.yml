@@ -1,0 +1,19 @@
+name: 功能建議 · Feature request
+description: 分享使用經驗或改善建議
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: 此表單將公開發布，請勿填寫個人資料。 Please omit personal information.
+  - type: textarea
+    id: need
+    attributes:
+      label: 使用情境與困擾 · What problem are you facing?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 希望如何改善 · Suggested improvement
+    validations:
+      required: true

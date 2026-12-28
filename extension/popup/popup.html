@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>PlayMend</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main>
+  <header><img src="../icons/icon48.png" alt="" width="32"><strong data-t="title"></strong><div id="modes">
+    <button data-mode="light"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    <button data-mode="dark"><svg viewBox="0 0 24 24"><path d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg></button>
+  </div></header>
+  <section aria-live="polite">
+    <div class="row"><h1 id="heading" data-t="progress"></h1><button id="check" data-t="check"></button></div>
+    <p id="reason"></p><p id="hint" hidden></p><p id="comparison" hidden></p>
+  </section>
+  <div id="review" hidden>
+    <strong id="count" aria-live="polite"></strong>
+    <ol id="names"></ol>
+  </div>
+  <p id="warning" hidden data-t="risk"></p>
+  <button hidden id="test" data-t="test"></button>
+  <button hidden class="light" id="cancel" data-t="cancel"></button>
+  <button hidden id="fix" data-t="fix"></button>
+  <button hidden id="restore" data-t="restore"></button>
+  <div hidden id="options">
+    <p data-t="allow"></p>
+    <button class="light" id="settings" data-t="settings"></button>
+    <button class="light" id="cross" data-t="cross"></button>
+  </div>
+  <details>
+    <summary data-t="tools"></summary>
+    <p data-t="hint"></p>
+    <button class="light" id="privateTest" data-t="privateTest"></button>
+    <button class="light" id="copy" data-t="copy"></button>
+  </details>
+  <details id="feedback">
+    <summary data-t="feedback"></summary>
+    <p data-t="publicNote"></p>
+    <a href="https://github.com/Raven03115/PlayMend/issues/new?template=bug.yml" target="_blank" rel="noopener noreferrer" data-t="reportBug"></a>
+    <a href="https://github.com/Raven03115/PlayMend/issues/new?template=idea.yml" target="_blank" rel="noopener noreferrer" data-t="suggest"></a>
+  </details>
+  <output role="status"></output>
+  <footer><span data-t="local"></span><div id="palette">
+    <button data-color="jade"></button><button data-color="blue"></button>
+    <button data-color="violet"></button><button data-color="rose"></button>
+  </div></footer>
+</main>
+<script src="popup.js"></script>
+</body></html>

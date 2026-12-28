@@ -1,0 +1,242 @@
+{
+  "title": {
+    "message": "播順 PlayMend"
+  },
+  "description": {
+    "message": "找出主影片無法播放、載入慢與卡頓的原因，按需修復。"
+  },
+  "absent": {
+    "message": "未找到可見的主影片。請將播放器捲到畫面中。"
+  },
+  "idle": {
+    "message": "尚未起播，請先按影片的播放鍵。"
+  },
+  "ok": {
+    "message": "主影片播放正常"
+  },
+  "denied": {
+    "message": "伺服器拒絕存取（403）。請確認登入狀態與觀看權限。"
+  },
+  "missing": {
+    "message": "伺服器找不到影片（404／410）。請向網站確認連結。"
+  },
+  "server": {
+    "message": "影片伺服器發生錯誤（5xx），請稍後再試。"
+  },
+  "slow": {
+    "message": "起播超過 5 秒，可能是伺服器回應慢或網路延遲高。請試其他線路。"
+  },
+  "network": {
+    "message": "連線失敗，請檢查網路、DNS 或 VPN 設定。"
+  },
+  "buffer": {
+    "message": "下載跟不上播放，緩衝已耗盡。請降低畫質或切換網路。"
+  },
+  "decode": {
+    "message": "解碼或畫面輸出異常。請檢查瀏覽器圖形加速設定。"
+  },
+  "overlay": {
+    "message": "透明圖層可能擋住播放控制。"
+  },
+  "muted": {
+    "message": "影片已靜音或音量為零。"
+  },
+  "retry": {
+    "message": "播放器未能起播或已停住，可嘗試靜音重播。"
+  },
+  "blocked": {
+    "message": "授權後，工具會依網站存取權限和攔截能力篩選外掛。你可以先查看名單，再決定是否測試。"
+  },
+  "testing": {
+    "message": "即將暫停 $1，影響此設定檔的所有分頁。"
+  },
+  "success": {
+    "message": "影片已恢復播放。$1 可能造成干擾，已暫停。離開網站時將嘗試恢復。"
+  },
+  "restored": {
+    "message": "已恢復 $1。"
+  },
+  "failed": {
+    "message": "未能恢復 $1，請立即到擴充功能管理頁手動啟用。"
+  },
+  "restore": {
+    "message": "立即恢復"
+  },
+  "none": {
+    "message": "沒有找到可確認的干擾來源。"
+  },
+  "uncertain": {
+    "message": "未重現攔截，已保留啟用狀態。"
+  },
+  "problem": {
+    "message": "操作未完成，請檢查權限與播放狀態。"
+  },
+  "fixed": {
+    "message": "已完成調整。"
+  },
+  "playingMuted": {
+    "message": "已靜音播放，可在播放器開啟聲音。"
+  },
+  "check": {
+    "message": "重新檢查"
+  },
+  "progress": {
+    "message": "檢查中…"
+  },
+  "tools": {
+    "message": "進階排查"
+  },
+  "privateTest": {
+    "message": "開啟無痕視窗"
+  },
+  "copy": {
+    "message": "複製診斷摘要"
+  },
+  "copied": {
+    "message": "摘要已複製"
+  },
+  "hint": {
+    "message": "無痕視窗的登入狀態、Cookie 和允許的外掛可能不同。"
+  },
+  "risk": {
+    "message": "測試會重載本頁。暫停外掛會影響同一設定檔的所有分頁，若播放未恢復，工具會立即嘗試重新啟用該外掛。"
+  },
+  "test": {
+    "message": "開始智慧排查"
+  },
+  "cross": {
+    "message": "交叉驗證一次"
+  },
+  "fix": {
+    "message": "一鍵修復"
+  },
+  "settings": {
+    "message": "恢復並開啟外掛設定"
+  },
+  "allow": {
+    "message": "可優先到外掛自己的設定中，將此網站加入允許清單。"
+  },
+  "pending": {
+    "message": "$1 待恢復。請勿移除診斷工具。"
+  },
+  "first": {
+    "message": "起播"
+  },
+  "stalls": {
+    "message": "卡頓"
+  },
+  "bufferLabel": {
+    "message": "緩衝"
+  },
+  "local": {
+    "message": "僅在本機診斷"
+  },
+  "normal": {
+    "message": "播放正常"
+  },
+  "issue": {
+    "message": "主影片診斷"
+  },
+  "resume": {
+    "message": "已恢復播放"
+  },
+  "busy": {
+    "message": "正在逐一驗證，請稍候。"
+  },
+  "unavailable": {
+    "message": "此頁無法操作，請開啟一般影片網頁。"
+  },
+  "settingHelp": {
+    "message": "請在擴充功能管理頁找到該外掛的選項。"
+  },
+  "light": {
+    "message": "亮色模式"
+  },
+  "dark": {
+    "message": "暗色模式"
+  },
+  "jade": {
+    "message": "青綠"
+  },
+  "blue": {
+    "message": "藍色"
+  },
+  "violet": {
+    "message": "紫色"
+  },
+  "rose": {
+    "message": "玫瑰紅"
+  },
+  "soundHelp": {
+    "message": "未能確認有聲播放。請直接在影片上按播放並確認音量。"
+  },
+  "direct": {
+    "message": "已比對主影片網址與伺服器回應。"
+  },
+  "inferred": {
+    "message": "依串流清單時間推估，尚無法直接確認來源。"
+  },
+  "offline": {
+    "message": "瀏覽器回報離線，請先檢查裝置連線。"
+  },
+  "multiple": {
+    "message": "多個來源同時變慢，可能是共用網路路徑不穩。"
+  },
+  "endpoint": {
+    "message": "其他來源正常，可能是特定影音節點或路徑異常。"
+  },
+  "response": {
+    "message": "等待伺服器回應時間偏長，可能與線路或伺服器有關。"
+  },
+  "variable": {
+    "message": "請求耗時差異大，可能有連線波動。"
+  },
+  "unknown": {
+    "message": "目前無法區分本機網路與伺服器瓶頸。"
+  },
+  "resumed": {
+    "message": "已確認播放繼續前進。"
+  },
+  "quality": {
+    "message": "降低一級畫質並重試"
+  },
+  "comparison": {
+    "message": "緩衝 $1 → $2 秒，播放前進 $3 秒。"
+  },
+  "suspect": {
+    "message": "疑似有擴充功能干擾播放"
+  },
+  "reviewHelp": {
+    "message": "目前尚未停用任何外掛。確認後將依序測試，每次只暫停一個。"
+  },
+  "confirmTest": {
+    "message": "確認並逐一測試"
+  },
+  "cancel": {
+    "message": "返回"
+  },
+  "candidateCount": {
+    "message": "找到 $1 個可能干擾播放的外掛"
+  },
+  "emptyList": {
+    "message": "沒有符合條件的外掛，未進行任何變更。"
+  },
+  "declined": {
+    "message": "未取得授權，沒有停用任何外掛。"
+  },
+  "changed": {
+    "message": "頁面或候選名單可能已變更，請重新排查。"
+  },
+  "feedback": {
+    "message": "意見回饋"
+  },
+  "publicNote": {
+    "message": "將開啟 GitHub 公開表單，不會自動附上診斷資料。請勿填寫私人網址、帳號或個資。"
+  },
+  "reportBug": {
+    "message": "回報問題 ↗"
+  },
+  "suggest": {
+    "message": "提出建議 ↗"
+  }
+}

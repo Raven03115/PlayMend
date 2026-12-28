@@ -1,0 +1,242 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Diagnose and fix playback failures, slow starts and buffering."
+  },
+  "absent": {
+    "message": "No main video in view. Scroll to the player."
+  },
+  "idle": {
+    "message": "Press play to begin checking."
+  },
+  "ok": {
+    "message": "Playback looks healthy"
+  },
+  "denied": {
+    "message": "Access denied (403). Check sign-in and viewing rights."
+  },
+  "missing": {
+    "message": "Video not found (404/410). Check the link with the site."
+  },
+  "server": {
+    "message": "Video server error (5xx). Try again later."
+  },
+  "slow": {
+    "message": "Slow start. Server or network latency may be high. Try another connection."
+  },
+  "network": {
+    "message": "Connection failed. Check network, DNS or VPN settings."
+  },
+  "buffer": {
+    "message": "Buffer depleted. Lower quality or change networks."
+  },
+  "decode": {
+    "message": "Decode or display issue. Check graphics acceleration."
+  },
+  "overlay": {
+    "message": "A transparent layer may block the controls."
+  },
+  "muted": {
+    "message": "Video is muted or volume is zero."
+  },
+  "retry": {
+    "message": "Playback failed or stalled. Try restarting muted."
+  },
+  "blocked": {
+    "message": "Review candidates based on site access and blocking permissions before testing."
+  },
+  "testing": {
+    "message": "Pausing $1 across all tabs in this profile."
+  },
+  "success": {
+    "message": "Playback resumed. $1 may interfere and is paused. Restoration will be attempted when leaving the site."
+  },
+  "restored": {
+    "message": "Restored $1."
+  },
+  "failed": {
+    "message": "Could not restore $1. Enable it manually in Extensions now."
+  },
+  "restore": {
+    "message": "Restore now"
+  },
+  "none": {
+    "message": "No interfering extension identified."
+  },
+  "uncertain": {
+    "message": "Block not reproduced. Extension left enabled."
+  },
+  "problem": {
+    "message": "Action incomplete. Check permissions and playback."
+  },
+  "fixed": {
+    "message": "Adjustment applied."
+  },
+  "playingMuted": {
+    "message": "Playing muted. Turn sound on in the player."
+  },
+  "check": {
+    "message": "Check again"
+  },
+  "progress": {
+    "message": "Checking…"
+  },
+  "tools": {
+    "message": "More options"
+  },
+  "privateTest": {
+    "message": "Open private window"
+  },
+  "copy": {
+    "message": "Copy summary"
+  },
+  "copied": {
+    "message": "Summary copied"
+  },
+  "hint": {
+    "message": "Sign-in, cookies and enabled extensions may differ in private windows."
+  },
+  "risk": {
+    "message": "Testing reloads this page. Pausing affects all tabs in this profile. If playback does not resume, the tool will immediately try to re-enable the extension."
+  },
+  "test": {
+    "message": "Start guided check"
+  },
+  "cross": {
+    "message": "Retest with extension on"
+  },
+  "fix": {
+    "message": "Fix now"
+  },
+  "settings": {
+    "message": "Restore and open settings"
+  },
+  "allow": {
+    "message": "Prefer adding this site to the extension’s allowlist."
+  },
+  "pending": {
+    "message": "$1 needs restoration. Keep Doctor installed."
+  },
+  "first": {
+    "message": "Start"
+  },
+  "stalls": {
+    "message": "Stalls"
+  },
+  "bufferLabel": {
+    "message": "Buffered"
+  },
+  "local": {
+    "message": "On-device only"
+  },
+  "normal": {
+    "message": "Playing"
+  },
+  "issue": {
+    "message": "Main video"
+  },
+  "resume": {
+    "message": "Playback resumed"
+  },
+  "busy": {
+    "message": "Testing one at a time…"
+  },
+  "unavailable": {
+    "message": "Open a regular web page with a video."
+  },
+  "settingHelp": {
+    "message": "Find the extension’s options in the Extensions manager."
+  },
+  "light": {
+    "message": "Light mode"
+  },
+  "dark": {
+    "message": "Dark mode"
+  },
+  "jade": {
+    "message": "Jade"
+  },
+  "blue": {
+    "message": "Blue"
+  },
+  "violet": {
+    "message": "Violet"
+  },
+  "rose": {
+    "message": "Rose"
+  },
+  "soundHelp": {
+    "message": "Sound playback could not be confirmed. Press play on the video and check its volume."
+  },
+  "direct": {
+    "message": "Matched the video URL to its response."
+  },
+  "inferred": {
+    "message": "Estimated from manifest timing. Source not confirmed."
+  },
+  "offline": {
+    "message": "Browser reports offline. Check connectivity."
+  },
+  "multiple": {
+    "message": "Multiple sources affected. Check your connection."
+  },
+  "endpoint": {
+    "message": "One media endpoint or route may be affected."
+  },
+  "response": {
+    "message": "Slow first response. Network or server delay possible."
+  },
+  "variable": {
+    "message": "Variable response times. Connection may be unstable."
+  },
+  "unknown": {
+    "message": "Cannot isolate the network or server bottleneck."
+  },
+  "resumed": {
+    "message": "Playback advancement verified."
+  },
+  "quality": {
+    "message": "Lower quality and retry"
+  },
+  "comparison": {
+    "message": "Buffer $1 → $2 s. Playback advanced $3 s."
+  },
+  "suspect": {
+    "message": "An extension may be interfering"
+  },
+  "reviewHelp": {
+    "message": "Nothing has been paused. Confirm to test one at a time."
+  },
+  "confirmTest": {
+    "message": "Confirm and test one at a time"
+  },
+  "cancel": {
+    "message": "Back"
+  },
+  "candidateCount": {
+    "message": "Possible extensions to test ($1)"
+  },
+  "emptyList": {
+    "message": "No eligible extensions. Nothing changed."
+  },
+  "declined": {
+    "message": "Permission declined. Nothing paused."
+  },
+  "changed": {
+    "message": "The page or candidates may have changed. Check again."
+  },
+  "feedback": {
+    "message": "Feedback"
+  },
+  "publicNote": {
+    "message": "Opens a public GitHub form. No diagnostics are attached. Omit private URLs and personal details."
+  },
+  "reportBug": {
+    "message": "Report a bug ↗"
+  },
+  "suggest": {
+    "message": "Suggest a feature ↗"
+  }
+}
