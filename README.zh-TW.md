@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="extension/icons/icon128.png" alt="播順 PlayMend 圖示" width="96" />
+  <img src="extension/icons/icon128.png" alt="PlayMend 圖示" width="96" />
 </p>
 
-<h1 align="center">播順 PlayMend</h1>
+<h1 align="center">PlayMend</h1>
 
 <p align="center">
   適用於 Microsoft Edge 與 Google Chrome 的本機影片播放診斷與修復工具。
@@ -14,7 +14,7 @@
 
 ---
 
-影片一直轉圈、突然卡住、沒有聲音，或按了播放卻沒反應？**播順 PlayMend** 會檢查畫面中的主影片，找出最可能的原因，並在有合適處理方式時提供對應的一鍵修復。
+影片一直轉圈、突然卡住、沒有聲音，或按了播放卻沒反應？**PlayMend** 會檢查畫面中的主影片，找出最可能的原因，並在有合適處理方式時提供對應的一鍵修復。
 
 ## 主要功能
 
@@ -29,14 +29,14 @@
 2. 在 Edge 網址列輸入 `edge://extensions`，或在 Chrome 輸入 `chrome://extensions`。
 3. 啟用**開發人員模式**，點擊**載入解壓縮的擴充功能**。
 4. 選取解壓後的 **`PlayMend-main/extension`** 資料夾（該層應看得到 `manifest.json`）。
-5. 將**播順 PlayMend** 釘選到工具列，並重新整理原本已開啟的影片分頁。
+5. 將**PlayMend** 釘選到工具列，並重新整理原本已開啟的影片分頁。
 
 > **更新與移除：** 更新或移除前，請先確認已恢復所有暫停中的外掛。更新時以新版內容覆蓋 `extension` 資料夾後，回到擴充功能管理頁按「重新載入」即可。
 
 ## 使用方式
 
 1. 開啟影片網頁，讓主播放器出現在畫面中。
-2. 點擊工具列上的**播順 PlayMend** 圖示，查看診斷結果與可用的處理方式。
+2. 點擊工具列上的**PlayMend** 圖示，查看診斷結果與可用的處理方式。
 3. 若有適用的修復按鈕可直接執行；若屬於伺服器拒絕存取或找不到影片（例如 HTTP 403 / 404 / 5xx），工具會直接告知限制，不進行無效操作。
 4. 疑似本機外掛攔截時，可自行決定是否授予外掛管理權限、檢視候選名單，確認後再逐一測試。
 

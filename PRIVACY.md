@@ -1,4 +1,4 @@
-# Privacy Policy · 播順 PlayMend 隱私聲明
+# Privacy Policy · PlayMend 隱私聲明
 
 [English](#english) · [繁體中文](#繁體中文)
 

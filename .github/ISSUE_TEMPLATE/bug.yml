@@ -8,8 +8,8 @@ body:
   - type: input
     id: environment
     attributes:
-      label: 瀏覽器與播順版本 · Browser and PlayMend versions
-      placeholder: Edge / PlayMend 1.0.0
+      label: 瀏覽器與 PlayMend 版本 · Browser and PlayMend versions
+      placeholder: Edge / PlayMend 1.0.1
     validations:
       required: true
   - type: textarea

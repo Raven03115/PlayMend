@@ -168,7 +168,7 @@ try {
     assert.equal(await ui.evalJS("document.documentElement.dataset.mode+document.documentElement.dataset.color"),'darkviolet')
     await ui.evalJS("document.querySelector('button[data-mode=light]').click()")
     assert.equal(await ui.evalJS('document.documentElement.dataset.mode'),'light')
-    assert.ok(await ui.evalJS("document.title.includes('PlayMend') && document.querySelector('header img').naturalWidth===48 && !document.querySelector('#scene')"))
+    assert.ok(await ui.evalJS("document.title==='PlayMend' && document.querySelector('header strong').textContent==='PlayMend' && document.querySelector('header img').naturalWidth===48 && !document.querySelector('#scene')"))
     console.log('PASS theme, brand, icon and no demo selector')
 
     for(const site of ['https://www.w3schools.com/html/html5_video.asp','https://www.w3.org/2010/05/video/mediaevents.html','https://www.youtube.com/watch?v=jNQXAC9IVRw']) {
