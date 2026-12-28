@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Erkennt und behebt Wiedergabefehler, langsame Starts und Unterbrechungen."
+  },
+  "absent": {
+    "message": "Zum Hauptvideo scrollen."
+  },
+  "reload": {
+    "message": "Dieser Tab war schon vor der Installation oder Aktualisierung von PlayMend geöffnet. Zur Diagnose neu laden. Nicht gespeicherte Eingaben können verloren gehen."
+  },
+  "reloadTab": {
+    "message": "Tab neu laden"
+  },
+  "idle": {
+    "message": "Wiedergabe starten."
+  },
+  "ok": {
+    "message": "Wiedergabe läuft normal"
+  },
+  "denied": {
+    "message": "Zugriff verweigert (403). Anmeldung und Rechte prüfen."
+  },
+  "missing": {
+    "message": "Video nicht gefunden (404/410). Link prüfen."
+  },
+  "server": {
+    "message": "Serverfehler (5xx). Später erneut versuchen."
+  },
+  "slow": {
+    "message": "Langsamer Start. Netzwerk oder Server möglicherweise verzögert."
+  },
+  "network": {
+    "message": "Verbindung fehlgeschlagen. Netzwerk, DNS oder VPN prüfen."
+  },
+  "buffer": {
+    "message": "Puffer leer. Qualität senken oder Netzwerk wechseln."
+  },
+  "decode": {
+    "message": "Bild- oder Dekodierfehler. Grafikbeschleunigung prüfen."
+  },
+  "overlay": {
+    "message": "Eine transparente Ebene verdeckt eventuell die Steuerung."
+  },
+  "muted": {
+    "message": "Ton aus oder Lautstärke auf null."
+  },
+  "retry": {
+    "message": "Wiedergabe gestoppt. Ohne Ton erneut versuchen."
+  },
+  "blocked": {
+    "message": "Nach Freigabe werden Erweiterungen nach Websitezugriff und Blockierfunktion gefiltert. Liste vor dem Test prüfen."
+  },
+  "testing": {
+    "message": "$1 wird in allen Tabs dieses Profils pausiert."
+  },
+  "success": {
+    "message": "Wiedergabe läuft wieder. $1 wurde als mögliche Ursache pausiert. Beim Verlassen der Website wird die Reaktivierung versucht."
+  },
+  "restored": {
+    "message": "$1 wieder aktiviert."
+  },
+  "failed": {
+    "message": "$1 konnte nicht wieder aktiviert werden. Jetzt unter Erweiterungen aktivieren."
+  },
+  "restore": {
+    "message": "Jetzt aktivieren"
+  },
+  "none": {
+    "message": "Keine störende Erweiterung gefunden."
+  },
+  "uncertain": {
+    "message": "Blockierung nicht reproduziert. Erweiterung bleibt aktiv."
+  },
+  "problem": {
+    "message": "Berechtigungen und Wiedergabe prüfen."
+  },
+  "fixed": {
+    "message": "Anpassung angewendet."
+  },
+  "playingMuted": {
+    "message": "Ton aus. Im Player einschalten."
+  },
+  "check": {
+    "message": "Erneut prüfen"
+  },
+  "progress": {
+    "message": "Prüfung…"
+  },
+  "tools": {
+    "message": "Weitere Optionen"
+  },
+  "privateTest": {
+    "message": "Privates Fenster öffnen"
+  },
+  "copy": {
+    "message": "Bericht kopieren"
+  },
+  "copied": {
+    "message": "Bericht kopiert"
+  },
+  "hint": {
+    "message": "Anmeldung, Cookies und Erweiterungen können im privaten Fenster abweichen."
+  },
+  "risk": {
+    "message": "Die Seite wird neu geladen. Die Pause betrifft alle Tabs dieses Profils. Startet das Video nicht, wird sofort versucht, die Erweiterung wieder zu aktivieren."
+  },
+  "test": {
+    "message": "Diagnose starten"
+  },
+  "cross": {
+    "message": "Mit aktiver Erweiterung prüfen"
+  },
+  "fix": {
+    "message": "Jetzt beheben"
+  },
+  "settings": {
+    "message": "Aktivieren und Einstellungen öffnen"
+  },
+  "allow": {
+    "message": "Diese Website zuerst in der Erweiterung erlauben."
+  },
+  "pending": {
+    "message": "$1 muss reaktiviert werden. PlayMend nicht entfernen."
+  },
+  "first": {
+    "message": "Start"
+  },
+  "stalls": {
+    "message": "Stopps"
+  },
+  "bufferLabel": {
+    "message": "Puffer"
+  },
+  "local": {
+    "message": "Nur lokal"
+  },
+  "normal": {
+    "message": "Läuft"
+  },
+  "issue": {
+    "message": "Hauptvideo"
+  },
+  "resume": {
+    "message": "Wiedergabe fortgesetzt"
+  },
+  "busy": {
+    "message": "Einzelprüfung…"
+  },
+  "unavailable": {
+    "message": "Eine normale Videoseite öffnen."
+  },
+  "settingHelp": {
+    "message": "Optionen unter Erweiterungen prüfen."
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "jade": {
+    "message": "Jade"
+  },
+  "blue": {
+    "message": "Blau"
+  },
+  "violet": {
+    "message": "Violett"
+  },
+  "rose": {
+    "message": "Rosa"
+  },
+  "soundHelp": {
+    "message": "Wiedergabe starten und Lautstärke prüfen."
+  },
+  "direct": {
+    "message": "Antwort passt zur Video-URL."
+  },
+  "inferred": {
+    "message": "Zeitliche Zuordnung der Playlist. Quelle unbestätigt."
+  },
+  "offline": {
+    "message": "Browser ist offline."
+  },
+  "multiple": {
+    "message": "Mehrere Quellen langsam. Netzwerk prüfen."
+  },
+  "endpoint": {
+    "message": "Ein Server oder Netzwerkpfad ist möglicherweise betroffen."
+  },
+  "response": {
+    "message": "Erste Antwort verzögert."
+  },
+  "variable": {
+    "message": "Schwankende Antwortzeiten."
+  },
+  "unknown": {
+    "message": "Netzwerk und Server nicht unterscheidbar."
+  },
+  "resumed": {
+    "message": "Fortschritt bestätigt."
+  },
+  "quality": {
+    "message": "Qualität senken und erneut versuchen"
+  },
+  "comparison": {
+    "message": "Puffer $1 → $2 s. Wiedergabe um $3 s fortgeschritten."
+  },
+  "suspect": {
+    "message": "Mögliche Störung durch Erweiterung"
+  },
+  "reviewHelp": {
+    "message": "Noch nichts pausiert. Nach Bestätigung erfolgt der Test einzeln."
+  },
+  "confirmTest": {
+    "message": "Bestätigen und einzeln testen"
+  },
+  "cancel": {
+    "message": "Zurück"
+  },
+  "candidateCount": {
+    "message": "Mögliche Verursacher ($1)"
+  },
+  "emptyList": {
+    "message": "Keine Kandidaten. Nichts geändert."
+  },
+  "declined": {
+    "message": "Keine Freigabe. Nichts pausiert."
+  },
+  "changed": {
+    "message": "Seite oder Liste eventuell geändert. Erneut prüfen."
+  },
+  "feedback": {
+    "message": "Feedback"
+  },
+  "publicNote": {
+    "message": "Öffentliches GitHub-Formular ohne Diagnoseanhang. Keine privaten Links oder persönlichen Daten angeben."
+  },
+  "reportBug": {
+    "message": "Fehler melden ↗"
+  },
+  "suggest": {
+    "message": "Idee vorschlagen ↗"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "auto": {
+    "message": "Browsersprache verwenden"
+  },
+  "demo": {
+    "message": "Simulation"
+  },
+  "example": {
+    "message": "Beispiel"
+  }
+}

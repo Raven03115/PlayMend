@@ -21,7 +21,8 @@ Video stuck buffering, frozen, muted, or refusing to play? **PlayMend** inspects
 - **Focused Diagnosis** — Distinguishes server access errors (HTTP 403 / 404 / 5xx), slow loading and buffering, decoding issues, transparent overlays, muted playback, and suspected local blocking.
 - **Guided Fixes** — Applies only applicable actions: resume playback, unmute with playback verification, clear transparent overlays, switch to a lower-quality source when provided by the player, or reload while preserving playback position.
 - **Transparent Extension Check** — When local blocking is suspected, optional extension management access lets you review candidate extensions before pausing anything. Extensions are tested one by one and restored automatically.
-- **Local & Private** — Runs entirely in your browser with no account, tracking, or external servers. Includes light/dark modes, four accent colors, English, and Traditional Chinese.
+- **Local & Private** — Runs entirely in your browser with no account, tracking, or external servers. Includes light/dark modes, four accent colors, and 14 interface languages.
+- **14 Languages** — English, 繁體中文, 简体中文, 日本語, 한국어, Español, Français, Deutsch, Português (Brasil), Русский, Bahasa Indonesia, Tiếng Việt, ไทย, and العربية. Follows your browser language, or pick one from the globe menu.
 
 ## Installation
 
@@ -29,9 +30,9 @@ Video stuck buffering, frozen, muted, or refusing to play? **PlayMend** inspects
 2. Open `edge://extensions` in Microsoft Edge or `chrome://extensions` in Google Chrome.
 3. Enable **Developer mode** and click **Load unpacked**.
 4. Select the extracted **`PlayMend-main/extension`** folder (the folder containing `manifest.json`).
-5. Pin **PlayMend** to your toolbar and refresh any open video tabs.
+5. Pin **PlayMend** to your toolbar and refresh any video tabs that were already open. PlayMend cannot inspect a tab until it has been refreshed, and shows a **Refresh this tab** button when needed.
 
-> **Updating & Uninstalling:** Before updating or removing PlayMend, make sure any temporarily paused extensions have been restored. To update, replace the `extension` folder contents and click **Reload** on the extensions page.
+> **Updating & Uninstalling:** Before updating or removing PlayMend, make sure any temporarily paused extensions have been restored. To update, replace the `extension` folder contents, click **Reload** on the extensions page, then refresh open video tabs.
 
 ## How to Use
 

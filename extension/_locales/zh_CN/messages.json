@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "诊断并修复视频无法播放、加载缓慢和卡顿问题。"
+  },
+  "absent": {
+    "message": "未看到主视频，请滚动到播放器。"
+  },
+  "reload": {
+    "message": "此标签页在 PlayMend 安装或更新前就已打开，暂时无法诊断。请刷新页面，未提交的内容可能会丢失。"
+  },
+  "reloadTab": {
+    "message": "刷新此标签页"
+  },
+  "idle": {
+    "message": "请先播放视频。"
+  },
+  "ok": {
+    "message": "播放正常"
+  },
+  "denied": {
+    "message": "拒绝访问（403），请检查登录状态和观看权限。"
+  },
+  "missing": {
+    "message": "找不到视频（404/410），请确认链接。"
+  },
+  "server": {
+    "message": "服务器错误（5xx），请稍后再试。"
+  },
+  "slow": {
+    "message": "加载缓慢，可能是服务器或网络延迟。"
+  },
+  "network": {
+    "message": "连接失败，请检查网络、DNS 或 VPN。"
+  },
+  "buffer": {
+    "message": "缓冲耗尽，请降低画质或切换网络。"
+  },
+  "decode": {
+    "message": "解码或显示异常，请检查图形加速。"
+  },
+  "overlay": {
+    "message": "透明图层可能挡住播放控件。"
+  },
+  "muted": {
+    "message": "视频已静音或音量为零。"
+  },
+  "retry": {
+    "message": "播放失败或卡住，可尝试静音重播。"
+  },
+  "blocked": {
+    "message": "授权后将根据网站访问和拦截权限筛选扩展。先查看名单，再决定是否测试。"
+  },
+  "testing": {
+    "message": "将暂停此配置文件所有标签页中的 $1。"
+  },
+  "success": {
+    "message": "播放已恢复。$1 可能造成干扰，已暂停。离开网站时将尝试恢复。"
+  },
+  "restored": {
+    "message": "已恢复 $1。"
+  },
+  "failed": {
+    "message": "无法恢复 $1，请立即在扩展管理页手动启用。"
+  },
+  "restore": {
+    "message": "立即恢复"
+  },
+  "none": {
+    "message": "未发现干扰来源。"
+  },
+  "uncertain": {
+    "message": "未重现拦截，已保留启用状态。"
+  },
+  "problem": {
+    "message": "未完成，请检查权限和播放状态。"
+  },
+  "fixed": {
+    "message": "已完成调整。"
+  },
+  "playingMuted": {
+    "message": "正在静音播放，可在播放器中打开声音。"
+  },
+  "check": {
+    "message": "重新检查"
+  },
+  "progress": {
+    "message": "检查中…"
+  },
+  "tools": {
+    "message": "高级排查"
+  },
+  "privateTest": {
+    "message": "打开无痕窗口"
+  },
+  "copy": {
+    "message": "复制诊断摘要"
+  },
+  "copied": {
+    "message": "已复制摘要"
+  },
+  "hint": {
+    "message": "无痕窗口的登录状态、Cookie 和扩展可能不同。"
+  },
+  "risk": {
+    "message": "测试会刷新本页。暂停影响此配置文件的所有标签页。播放未恢复时将立即尝试重新启用扩展。"
+  },
+  "test": {
+    "message": "开始智能排查"
+  },
+  "cross": {
+    "message": "重新启用后验证"
+  },
+  "fix": {
+    "message": "一键修复"
+  },
+  "settings": {
+    "message": "恢复并打开设置"
+  },
+  "allow": {
+    "message": "建议优先在扩展中允许此网站。"
+  },
+  "pending": {
+    "message": "$1 等待恢复，请勿卸载 PlayMend。"
+  },
+  "first": {
+    "message": "起播"
+  },
+  "stalls": {
+    "message": "卡顿"
+  },
+  "bufferLabel": {
+    "message": "缓冲"
+  },
+  "local": {
+    "message": "仅本机诊断"
+  },
+  "normal": {
+    "message": "正在播放"
+  },
+  "issue": {
+    "message": "主视频诊断"
+  },
+  "resume": {
+    "message": "播放已恢复"
+  },
+  "busy": {
+    "message": "正在逐一测试…"
+  },
+  "unavailable": {
+    "message": "请打开普通视频网页。"
+  },
+  "settingHelp": {
+    "message": "请在扩展管理页查看选项。"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "jade": {
+    "message": "青绿"
+  },
+  "blue": {
+    "message": "蓝色"
+  },
+  "violet": {
+    "message": "紫色"
+  },
+  "rose": {
+    "message": "玫红"
+  },
+  "soundHelp": {
+    "message": "请在视频上按播放并检查音量。"
+  },
+  "direct": {
+    "message": "已匹配视频网址与响应。"
+  },
+  "inferred": {
+    "message": "根据播放列表时间推测，来源未确认。"
+  },
+  "offline": {
+    "message": "浏览器已离线。"
+  },
+  "multiple": {
+    "message": "多个来源变慢，请检查网络。"
+  },
+  "endpoint": {
+    "message": "特定视频节点或线路可能异常。"
+  },
+  "response": {
+    "message": "首次响应较慢，可能是网络或服务器延迟。"
+  },
+  "variable": {
+    "message": "响应时间波动较大。"
+  },
+  "unknown": {
+    "message": "无法区分网络与服务器瓶颈。"
+  },
+  "resumed": {
+    "message": "已确认视频继续播放。"
+  },
+  "quality": {
+    "message": "降低一级画质并重试"
+  },
+  "comparison": {
+    "message": "缓冲 $1 → $2 秒，播放前进 $3 秒。"
+  },
+  "suspect": {
+    "message": "疑似有扩展干扰播放"
+  },
+  "reviewHelp": {
+    "message": "尚未暂停任何扩展。确认后每次只测试一个。"
+  },
+  "confirmTest": {
+    "message": "确认并逐一测试"
+  },
+  "cancel": {
+    "message": "返回"
+  },
+  "candidateCount": {
+    "message": "找到 $1 个可疑扩展"
+  },
+  "emptyList": {
+    "message": "没有符合条件的扩展，未作更改。"
+  },
+  "declined": {
+    "message": "未授权，没有暂停扩展。"
+  },
+  "changed": {
+    "message": "页面或名单可能已更改，请重新检查。"
+  },
+  "feedback": {
+    "message": "意见反馈"
+  },
+  "publicNote": {
+    "message": "将打开 GitHub 公开表单，不附加诊断信息。请勿填写私人网址或个人信息。"
+  },
+  "reportBug": {
+    "message": "报告问题 ↗"
+  },
+  "suggest": {
+    "message": "提出建议 ↗"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "auto": {
+    "message": "跟随浏览器"
+  },
+  "demo": {
+    "message": "模拟情境"
+  },
+  "example": {
+    "message": "示例"
+  }
+}

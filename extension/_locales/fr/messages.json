@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Diagnostique et corrige les erreurs de lecture, les lenteurs et les interruptions."
+  },
+  "absent": {
+    "message": "Faites défiler la page jusqu’à la vidéo principale."
+  },
+  "reload": {
+    "message": "Cet onglet a été ouvert avant l’installation ou la mise à jour de PlayMend. Actualisez-le pour lancer le diagnostic. Les saisies non enregistrées peuvent être perdues."
+  },
+  "reloadTab": {
+    "message": "Actualiser cet onglet"
+  },
+  "idle": {
+    "message": "Lancez la lecture."
+  },
+  "ok": {
+    "message": "Lecture normale"
+  },
+  "denied": {
+    "message": "Accès refusé (403). Vérifiez votre compte et vos droits."
+  },
+  "missing": {
+    "message": "Vidéo introuvable (404/410). Vérifiez le lien."
+  },
+  "server": {
+    "message": "Erreur serveur (5xx). Réessayez plus tard."
+  },
+  "slow": {
+    "message": "Démarrage lent. Retard possible du réseau ou du serveur."
+  },
+  "network": {
+    "message": "Connexion impossible. Vérifiez le réseau, le DNS ou le VPN."
+  },
+  "buffer": {
+    "message": "Tampon vide. Réduisez la qualité ou changez de réseau."
+  },
+  "decode": {
+    "message": "Erreur de décodage ou d’affichage. Vérifiez l’accélération graphique."
+  },
+  "overlay": {
+    "message": "Une couche transparente peut bloquer les commandes."
+  },
+  "muted": {
+    "message": "Son coupé ou volume à zéro."
+  },
+  "retry": {
+    "message": "Lecture interrompue. Réessayez sans le son."
+  },
+  "blocked": {
+    "message": "Après autorisation, les extensions seront filtrées selon leur accès au site et leur capacité de blocage. Consultez la liste avant le test."
+  },
+  "testing": {
+    "message": "Suspension de $1 dans tous les onglets du profil."
+  },
+  "success": {
+    "message": "Lecture reprise. $1 est suspectée et suspendue. Une réactivation sera tentée en quittant le site."
+  },
+  "restored": {
+    "message": "$1 réactivée."
+  },
+  "failed": {
+    "message": "Échec de la réactivation de $1. Réactivez-la dans Extensions dès maintenant."
+  },
+  "restore": {
+    "message": "Réactiver"
+  },
+  "none": {
+    "message": "Aucune interférence identifiée."
+  },
+  "uncertain": {
+    "message": "Blocage non reproduit. Extension laissée active."
+  },
+  "problem": {
+    "message": "Vérifiez les autorisations et la lecture."
+  },
+  "fixed": {
+    "message": "Réglage appliqué."
+  },
+  "playingMuted": {
+    "message": "Lecture sans son. Activez-le dans le lecteur."
+  },
+  "check": {
+    "message": "Revérifier"
+  },
+  "progress": {
+    "message": "Vérification…"
+  },
+  "tools": {
+    "message": "Plus d’options"
+  },
+  "privateTest": {
+    "message": "Ouvrir une fenêtre privée"
+  },
+  "copy": {
+    "message": "Copier le résumé"
+  },
+  "copied": {
+    "message": "Résumé copié"
+  },
+  "hint": {
+    "message": "La session, les cookies et les extensions peuvent différer en navigation privée."
+  },
+  "risk": {
+    "message": "La page sera rechargée. La suspension touche tous les onglets du profil. Si la lecture ne reprend pas, une réactivation sera tentée immédiatement."
+  },
+  "test": {
+    "message": "Lancer le diagnostic"
+  },
+  "cross": {
+    "message": "Retester avec l’extension active"
+  },
+  "fix": {
+    "message": "Réparer"
+  },
+  "settings": {
+    "message": "Réactiver et ouvrir les réglages"
+  },
+  "allow": {
+    "message": "Essayez d’abord d’autoriser ce site dans l’extension."
+  },
+  "pending": {
+    "message": "$1 doit être réactivée. Gardez PlayMend installé."
+  },
+  "first": {
+    "message": "Début"
+  },
+  "stalls": {
+    "message": "Arrêts"
+  },
+  "bufferLabel": {
+    "message": "Tampon"
+  },
+  "local": {
+    "message": "Sur cet appareil"
+  },
+  "normal": {
+    "message": "En lecture"
+  },
+  "issue": {
+    "message": "Vidéo principale"
+  },
+  "resume": {
+    "message": "Lecture reprise"
+  },
+  "busy": {
+    "message": "Test individuel…"
+  },
+  "unavailable": {
+    "message": "Ouvrez une page vidéo classique."
+  },
+  "settingHelp": {
+    "message": "Consultez les réglages dans Extensions."
+  },
+  "light": {
+    "message": "Clair"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "jade": {
+    "message": "Jade"
+  },
+  "blue": {
+    "message": "Bleu"
+  },
+  "violet": {
+    "message": "Violet"
+  },
+  "rose": {
+    "message": "Rose"
+  },
+  "soundHelp": {
+    "message": "Lancez la lecture et vérifiez le volume."
+  },
+  "direct": {
+    "message": "Réponse liée à l’URL de la vidéo."
+  },
+  "inferred": {
+    "message": "Estimation selon l’heure de la liste. Source incertaine."
+  },
+  "offline": {
+    "message": "Hors ligne."
+  },
+  "multiple": {
+    "message": "Plusieurs sources lentes. Vérifiez le réseau."
+  },
+  "endpoint": {
+    "message": "Un serveur ou un trajet peut être en cause."
+  },
+  "response": {
+    "message": "Première réponse lente."
+  },
+  "variable": {
+    "message": "Temps de réponse variables."
+  },
+  "unknown": {
+    "message": "Impossible de distinguer réseau et serveur."
+  },
+  "resumed": {
+    "message": "Progression confirmée."
+  },
+  "quality": {
+    "message": "Réduire la qualité et réessayer"
+  },
+  "comparison": {
+    "message": "Tampon $1 → $2 s. Lecture avancée de $3 s."
+  },
+  "suspect": {
+    "message": "Interférence possible d’une extension"
+  },
+  "reviewHelp": {
+    "message": "Aucune suspension. Après confirmation, les extensions seront testées une par une."
+  },
+  "confirmTest": {
+    "message": "Confirmer et tester une par une"
+  },
+  "cancel": {
+    "message": "Retour"
+  },
+  "candidateCount": {
+    "message": "Extensions à vérifier ($1)"
+  },
+  "emptyList": {
+    "message": "Aucune extension admissible. Aucun changement."
+  },
+  "declined": {
+    "message": "Autorisation refusée. Aucune suspension."
+  },
+  "changed": {
+    "message": "La page ou la liste a pu changer. Revérifiez."
+  },
+  "feedback": {
+    "message": "Votre avis"
+  },
+  "publicNote": {
+    "message": "Formulaire public GitHub sans diagnostic joint. Évitez les liens privés et les données personnelles."
+  },
+  "reportBug": {
+    "message": "Signaler un problème ↗"
+  },
+  "suggest": {
+    "message": "Proposer une idée ↗"
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "auto": {
+    "message": "Langue du navigateur"
+  },
+  "demo": {
+    "message": "Simulation"
+  },
+  "example": {
+    "message": "Exemple"
+  }
+}

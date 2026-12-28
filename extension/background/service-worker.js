@@ -1,12 +1,17 @@
+import { translation } from '../language.js'
 import { primary, diagnose, evidence } from './diagnosis.js'
 import { rank } from './suspect-ranker.js'
 
 const pages=new Map(), starts=new Map(), local=chrome.storage.local
 local.setAccessLevel({accessLevel:'TRUSTED_CONTEXTS'}).catch(()=>{})
-const t=(key,name)=>chrome.i18n.getMessage(key,name)
+async function language() {
+  try {return await translation((await local.get('language')).language)}
+  catch {return {t:(key,name)=>chrome.i18n.getMessage(key,name),dir:chrome.i18n.getMessage('@@bidi_dir')}}
+}
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms))
 const pending=async()=> (await local.get('pending')).pending
 const message=(tab,m,options)=>chrome.tabs.sendMessage(tab,m,options).catch(()=>false)
+const restricted=/^https:\/\/(microsoftedge\.microsoft\.com\/addons|chromewebstore\.google\.com|chrome\.google\.com\/webstore)/
 const origin=url=>{try{return new URL(url).origin}catch{return ''}}
 // Keep failure evidence in browser memory if the MV3 worker goes idle.
 const keyFor=tab=>'events-'+tab
@@ -31,6 +36,15 @@ function page(tab) {
 function inspect(tab) {
   const p=page(tab), v=primary([...p.frames.values()].flat())
   return {v,code:diagnose(v,p.events)}
+}
+// Tabs opened before installation or an update have no working monitor until
+// they are refreshed. Do not report that as a missing video.
+async function access(tab) {
+  if(await message(tab,{op:'ping'},{frameId:0})===true) return ''
+  const info=await chrome.tabs.get(tab).catch(()=>null)
+  // Without the tabs permission, url is only exposed for http(s) pages.
+  if(!/^https?:/.test(info?.url || '') || restricted.test(info.url)) return 'unavailable'
+  return info.status==='complete'?'reload':''
 }
 function badge(tab) {
   const {v,code}=inspect(tab)
@@ -78,8 +92,9 @@ chrome.webRequest.onCompleted.addListener(finish,filter,['responseHeaders'])
 chrome.webRequest.onErrorOccurred.addListener(finish,filter)
 
 async function notify(tab,key,name,restore=false) {
+  const {t,dir}=await language()
   const text=t(key,name)
-  await message(tab,{op:'notice',text,restore},{frameId:0})
+  await message(tab,{op:'notice',text,restore,dir,restoreLabel:t('restore')},{frameId:0})
   await chrome.notifications.create('doctor',{type:'basic',iconUrl:'icons/icon128.png',
     title:t('title'),message:text,priority:key==='failed'?2:0}).catch(()=>{})
 }
@@ -243,7 +258,9 @@ async function handle(m,sender) {
   if(m.op==='test'||m.op==='cross') return begin(tab,m.op==='cross',m.approved)
   if(m.op==='scan') {
     await recoverEvents(tab)
+    const p=page(tab)
     await message(tab,{op:'scan'})
+    p.access=await access(tab)
     await sleep(150)
   }
   const {v,code}=inspect(tab)
@@ -264,14 +281,15 @@ async function handle(m,sender) {
     else p.result=null
     const success=['buffer','retry'].includes(code)?'resumed':'fixed'
     const failure=code==='muted'?'soundHelp':'problem'
-    await message(tab,{op:'notice',text:t(ok?success:failure)},{frameId:0})
+    const {t,dir}=await language()
+    await message(tab,{op:'notice',dir,text:t(ok?success:failure)},{frameId:0})
     return ok
   }
   const p=await pending()
-  const {events,result,fixing}=page(tab)
+  const {events,result,fixing,access:state}=page(tab)
   const comparison=result && result.doc===v?.doc && result.id===v.id && result.src===v.src &&
     Date.now()-result.at<15000 ? result : null
-  return {code,hint:evidence(v,events,code),fixing,quality:code==='buffer' && v?.lower,
+  return {code:v?code:state || code,hint:evidence(v,events,code),fixing,quality:code==='buffer' && v?.lower,
     comparison:comparison && [comparison.before,comparison.after,comparison.advanced].map(n=>n.toFixed(1)),
     stats:v && {first:v.first,stalls:v.stalls,buffer:Math.round(v.buffer*10)/10,ready:v.ready},
     busy:!!job, name:p?.name,failed:p?.failed,canCross:p?.confirmed && p.tab===tab,

@@ -1,3 +1,4 @@
+import {languages,resolveLanguage} from '../extension/language.js'
 import {spawn} from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -21,7 +22,8 @@ const crash=process.argv.includes('--crash')
 const recovery=crash || process.argv.includes('--recovery')
 const perf=process.argv.includes('--perf')
 const live=process.argv.includes('--live')
-const optional=live || process.argv.includes('--optional')
+const stale=process.argv.includes('--stale')
+const optional=live || stale || process.argv.includes('--optional')
 if(!optional) {
   manifest.permissions.push('management')
   delete manifest.optional_permissions
@@ -129,6 +131,46 @@ try {
     assert.equal((await call('scan')).failed,true)
     assert.ok(await sw.evalJS("chrome.storage.local.get('pending').then(x=>!!x.pending)"))
     console.log('PASS missing management preserves record and warns')
+  } else if(stale) {
+    // Reloading the extension leaves this tab without a working monitor, as
+    // when PlayMend is installed or updated while a video page is already open.
+    await page.send('Page.navigate',{url:'https://www.w3.org/2010/05/video/mediaevents.html'})
+    await until(()=>page.evalJS("!!document.querySelector('video')").catch(()=>false),'video page',20000)
+    const play="var v=document.querySelector('video');v.scrollIntoView({block:'center'});v.muted=true;v.play().catch(()=>{})"
+    await page.evalJS(play)
+    await until(()=>page.evalJS('v.currentTime>.5'),'playback',15000)
+    assert.equal((await call('scan')).code,'muted')
+    const old=(await fetchJson(api+'list')).find(x=>x.url.endsWith('/background/service-worker.js')).id
+    await sw.evalJS('setTimeout(()=>chrome.runtime.reload(),50)')
+    const fresh=await connect(await until(async()=>(await fetchJson(api+'list'))
+      .find(x=>x.url.endsWith('/background/service-worker.js') && x.id!==old),'reloaded worker',15000))
+    await sleep(800)
+    await until(()=>fresh.evalJS("typeof chrome.tabs?.query==='function'"),'reloaded API')
+    await fresh.evalJS("chrome.tabs.create({active:false,url:'"+url+"'}).then(t=>t.id)")
+    const popup=await connect(await find(url))
+    const ask=(op,tab=id)=>popup.evalJS('chrome.runtime.sendMessage('+JSON.stringify({op,tab})+')')
+    assert.ok(await page.evalJS('v.currentTime>.5'),'the page itself was not refreshed')
+    assert.equal((await ask('scan')).code,'reload')
+    const dict=JSON.parse(fs.readFileSync(path.join(ext,'_locales',resolveLanguage(await popup.evalJS('chrome.i18n.getUILanguage()')),'messages.json'),'utf8'))
+    await until(()=>popup.evalJS("document.querySelector('#reason').textContent==="+JSON.stringify(dict.reload.message)+
+      " && !document.querySelector('#fix').hidden && document.querySelector('#fix').textContent==="+JSON.stringify(dict.reloadTab.message)),'refresh advice')
+    console.log('PASS tab opened earlier asks for a refresh')
+    const settings=await fresh.evalJS("chrome.tabs.create({active:false,url:'edge://version/'}).then(t=>t.id)")
+    await sleep(1000)
+    assert.equal((await ask('scan',settings)).code,'unavailable')
+    console.log('PASS browser page is reported as unavailable')
+    await page.evalJS('window.beforeRefresh=true')
+    await popup.evalJS("document.querySelector('#fix').click()")
+    await until(()=>page.evalJS("!window.beforeRefresh && document.readyState==='complete' && !!document.querySelector('video')").catch(()=>false),'refreshed page',20000)
+    await page.evalJS(play)
+    await until(()=>page.evalJS('v.currentTime>.5'),'playback after refresh',15000)
+    assert.equal((await ask('scan')).code,'muted')
+    await until(()=>popup.evalJS("document.querySelector('#reason').textContent==="+JSON.stringify(dict.muted.message)),'popup recovery')
+    console.log('PASS one click refresh restores detection')
+    await page.send('Page.navigate',{url:base+'seed'})
+    await sleep(800)
+    assert.equal((await ask('scan')).code,'absent')
+    console.log('PASS page without video still reports none')
   } else if(adguard) {
     const real=await sw.evalJS("chrome.management.getAll().then(a=>a.find(e=>/adguard/i.test(e.name)))")
     assert.ok(real?.enabled && real.mayDisable)
@@ -170,6 +212,21 @@ try {
     assert.equal(await ui.evalJS('document.documentElement.dataset.mode'),'light')
     assert.ok(await ui.evalJS("document.title==='PlayMend' && document.querySelector('header strong').textContent==='PlayMend' && document.querySelector('header img').naturalWidth===48 && !document.querySelector('#scene')"))
     console.log('PASS theme, brand, icon and no demo selector')
+    const choose=async value=>ui.evalJS("(()=>{const el=document.getElementById('language');el.value="+JSON.stringify(value)+";el.dispatchEvent(new Event('change'))})()")
+    for(const locale of Object.keys(languages)){
+      await choose(locale)
+      const dict=JSON.parse(fs.readFileSync(path.join(ext,'_locales',locale,'messages.json'),'utf8'))
+      await until(()=>ui.evalJS('document.documentElement.lang==='+JSON.stringify(locale.replace('_','-'))),'language '+locale)
+      assert.equal(await ui.evalJS("document.getElementById('check').textContent"),dict.check.message)
+      assert.equal(await ui.evalJS("document.dir"),locale==='ar'?'rtl':'ltr')
+      assert.ok(await ui.evalJS("document.body.scrollWidth<=380"),locale)
+    }
+    await ui.send('Page.reload')
+    await until(()=>ui.evalJS("document.getElementById('language')?.value==='ar' && document.dir==='rtl'"),'remember Arabic')
+    await choose('auto')
+    await until(()=>sw.evalJS("chrome.storage.local.get('language').then(x=>x.language==='auto')"),'automatic language')
+    assert.equal(await ui.evalJS('document.documentElement.lang'),resolveLanguage(await ui.evalJS('chrome.i18n.getUILanguage()')).replace('_','-'))
+    console.log('PASS all 14 languages, RTL, width, persistence and browser default')
 
     for(const site of ['https://www.w3schools.com/html/html5_video.asp','https://www.w3.org/2010/05/video/mediaevents.html','https://www.youtube.com/watch?v=jNQXAC9IVRw']) {
       await page.send('Page.navigate',{url:site})

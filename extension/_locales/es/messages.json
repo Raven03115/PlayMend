@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Diagnostica y corrige errores de reproducción, inicios lentos e interrupciones."
+  },
+  "absent": {
+    "message": "Desplázate hasta el vídeo principal."
+  },
+  "reload": {
+    "message": "Esta pestaña se abrió antes de instalar o actualizar PlayMend. Recárgala para diagnosticarla. Podrías perder datos sin guardar."
+  },
+  "reloadTab": {
+    "message": "Recargar esta pestaña"
+  },
+  "idle": {
+    "message": "Pulsa reproducir para empezar."
+  },
+  "ok": {
+    "message": "Reproducción normal"
+  },
+  "denied": {
+    "message": "Acceso denegado (403). Comprueba tu sesión y permisos."
+  },
+  "missing": {
+    "message": "Vídeo no encontrado (404/410). Revisa el enlace."
+  },
+  "server": {
+    "message": "Error del servidor (5xx). Inténtalo más tarde."
+  },
+  "slow": {
+    "message": "Inicio lento. Puede haber retrasos en la red o el servidor."
+  },
+  "network": {
+    "message": "Conexión fallida. Revisa la red, DNS o VPN."
+  },
+  "buffer": {
+    "message": "Búfer vacío. Baja la calidad o cambia de red."
+  },
+  "decode": {
+    "message": "Error de imagen o decodificación. Revisa la aceleración gráfica."
+  },
+  "overlay": {
+    "message": "Una capa transparente podría bloquear los controles."
+  },
+  "muted": {
+    "message": "Vídeo silenciado o volumen a cero."
+  },
+  "retry": {
+    "message": "Reproducción detenida. Prueba sin sonido."
+  },
+  "blocked": {
+    "message": "Con tu permiso, se filtrarán las extensiones según el acceso al sitio y la capacidad de bloqueo. Revisa la lista antes de probar."
+  },
+  "testing": {
+    "message": "Se pausará $1 en todas las pestañas del perfil."
+  },
+  "success": {
+    "message": "Se reanudó el vídeo. Se pausó $1 por posible interferencia. Se intentará reactivar al salir del sitio."
+  },
+  "restored": {
+    "message": "Se reactivó $1."
+  },
+  "failed": {
+    "message": "No se pudo reactivar $1. Actívala ya en Extensiones."
+  },
+  "restore": {
+    "message": "Reactivar ahora"
+  },
+  "none": {
+    "message": "No se identificó ninguna interferencia."
+  },
+  "uncertain": {
+    "message": "No se reprodujo el bloqueo. La extensión sigue activa."
+  },
+  "problem": {
+    "message": "Revisa los permisos y la reproducción."
+  },
+  "fixed": {
+    "message": "Ajuste aplicado."
+  },
+  "playingMuted": {
+    "message": "Sin sonido. Actívalo en el reproductor."
+  },
+  "check": {
+    "message": "Revisar"
+  },
+  "progress": {
+    "message": "Revisando…"
+  },
+  "tools": {
+    "message": "Más opciones"
+  },
+  "privateTest": {
+    "message": "Abrir ventana privada"
+  },
+  "copy": {
+    "message": "Copiar resumen"
+  },
+  "copied": {
+    "message": "Resumen copiado"
+  },
+  "hint": {
+    "message": "La sesión, las cookies y las extensiones pueden variar en modo privado."
+  },
+  "risk": {
+    "message": "La prueba recarga la página y afecta a todas las pestañas del perfil. Si el vídeo no se reanuda, se intentará reactivar la extensión de inmediato."
+  },
+  "test": {
+    "message": "Iniciar diagnóstico"
+  },
+  "cross": {
+    "message": "Repetir con la extensión activa"
+  },
+  "fix": {
+    "message": "Reparar"
+  },
+  "settings": {
+    "message": "Reactivar y abrir ajustes"
+  },
+  "allow": {
+    "message": "Prueba primero a permitir este sitio en la extensión."
+  },
+  "pending": {
+    "message": "Falta reactivar $1. No desinstales PlayMend."
+  },
+  "first": {
+    "message": "Inicio"
+  },
+  "stalls": {
+    "message": "Pausas"
+  },
+  "bufferLabel": {
+    "message": "Búfer"
+  },
+  "local": {
+    "message": "Solo en el dispositivo"
+  },
+  "normal": {
+    "message": "En reproducción"
+  },
+  "issue": {
+    "message": "Vídeo principal"
+  },
+  "resume": {
+    "message": "Reproducción reanudada"
+  },
+  "busy": {
+    "message": "Probando una a una…"
+  },
+  "unavailable": {
+    "message": "Abre una página con vídeo."
+  },
+  "settingHelp": {
+    "message": "Busca las opciones en Extensiones."
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "jade": {
+    "message": "Jade"
+  },
+  "blue": {
+    "message": "Azul"
+  },
+  "violet": {
+    "message": "Violeta"
+  },
+  "rose": {
+    "message": "Rosa"
+  },
+  "soundHelp": {
+    "message": "Pulsa reproducir y revisa el volumen."
+  },
+  "direct": {
+    "message": "La respuesta coincide con la URL del vídeo."
+  },
+  "inferred": {
+    "message": "Estimación por hora de la lista. Origen sin confirmar."
+  },
+  "offline": {
+    "message": "Sin conexión."
+  },
+  "multiple": {
+    "message": "Varias fuentes lentas. Revisa tu red."
+  },
+  "endpoint": {
+    "message": "Posible fallo de una ruta o servidor."
+  },
+  "response": {
+    "message": "Primera respuesta lenta."
+  },
+  "variable": {
+    "message": "Tiempos de respuesta irregulares."
+  },
+  "unknown": {
+    "message": "No se distingue entre red y servidor."
+  },
+  "resumed": {
+    "message": "Avance confirmado."
+  },
+  "quality": {
+    "message": "Bajar la calidad y reintentar"
+  },
+  "comparison": {
+    "message": "Búfer $1 → $2 s. Avance de $3 s."
+  },
+  "suspect": {
+    "message": "Posible interferencia de una extensión"
+  },
+  "reviewHelp": {
+    "message": "Aún no se ha pausado nada. Al confirmar se probarán una a una."
+  },
+  "confirmTest": {
+    "message": "Confirmar y probar una a una"
+  },
+  "cancel": {
+    "message": "Volver"
+  },
+  "candidateCount": {
+    "message": "Posibles extensiones ($1)"
+  },
+  "emptyList": {
+    "message": "Sin candidatas. No hubo cambios."
+  },
+  "declined": {
+    "message": "Sin permiso. No se pausó nada."
+  },
+  "changed": {
+    "message": "La página o la lista pudo cambiar. Revisa de nuevo."
+  },
+  "feedback": {
+    "message": "Comentarios"
+  },
+  "publicNote": {
+    "message": "Formulario público de GitHub sin diagnóstico adjunto. Omite datos personales y enlaces privados."
+  },
+  "reportBug": {
+    "message": "Informar de un error ↗"
+  },
+  "suggest": {
+    "message": "Sugerir una mejora ↗"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "auto": {
+    "message": "Usar idioma del navegador"
+  },
+  "demo": {
+    "message": "Simulación"
+  },
+  "example": {
+    "message": "Ejemplo"
+  }
+}

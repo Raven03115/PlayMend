@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "動画の再生エラー、読み込みの遅延や途切れを診断・修復します。"
+  },
+  "absent": {
+    "message": "メイン動画が見えません。プレーヤーまでスクロールしてください。"
+  },
+  "reload": {
+    "message": "このタブは PlayMend のインストールまたは更新前に開かれています。診断するには再読み込みしてください。未送信の入力は失われる場合があります。"
+  },
+  "reloadTab": {
+    "message": "このタブを再読み込み"
+  },
+  "idle": {
+    "message": "再生を押してください。"
+  },
+  "ok": {
+    "message": "再生は正常です"
+  },
+  "denied": {
+    "message": "アクセス拒否（403）。ログインと視聴権限を確認してください。"
+  },
+  "missing": {
+    "message": "動画がありません（404/410）。リンクを確認してください。"
+  },
+  "server": {
+    "message": "サーバーエラー（5xx）。後でもう一度お試しください。"
+  },
+  "slow": {
+    "message": "読み込みが遅いです。回線やサーバーの遅延が考えられます。"
+  },
+  "network": {
+    "message": "接続失敗。回線、DNS、VPN を確認してください。"
+  },
+  "buffer": {
+    "message": "バッファ不足です。画質を下げるか回線を変更してください。"
+  },
+  "decode": {
+    "message": "映像のデコードまたは表示に問題があります。描画アクセラレーションを確認してください。"
+  },
+  "overlay": {
+    "message": "透明な要素が操作を妨げている可能性があります。"
+  },
+  "muted": {
+    "message": "ミュート中または音量がゼロです。"
+  },
+  "retry": {
+    "message": "再生が停止しました。ミュートで再試行できます。"
+  },
+  "blocked": {
+    "message": "許可後、サイトへのアクセスとブロック権限から候補を絞ります。テスト前に一覧を確認できます。"
+  },
+  "testing": {
+    "message": "このプロファイルの全タブで $1 を停止します。"
+  },
+  "success": {
+    "message": "再生が再開しました。影響が疑われる $1 を停止中です。サイトを離れると再有効化を試みます。"
+  },
+  "restored": {
+    "message": "$1 を再有効化しました。"
+  },
+  "failed": {
+    "message": "$1 を復元できません。拡張機能の管理画面で今すぐ有効にしてください。"
+  },
+  "restore": {
+    "message": "今すぐ復元"
+  },
+  "none": {
+    "message": "原因となる拡張機能は見つかりません。"
+  },
+  "uncertain": {
+    "message": "再現しなかったため有効のままです。"
+  },
+  "problem": {
+    "message": "権限と再生状態を確認してください。"
+  },
+  "fixed": {
+    "message": "調整しました。"
+  },
+  "playingMuted": {
+    "message": "ミュートで再生中です。プレーヤーで音を有効にできます。"
+  },
+  "check": {
+    "message": "再確認"
+  },
+  "progress": {
+    "message": "確認中…"
+  },
+  "tools": {
+    "message": "詳細診断"
+  },
+  "privateTest": {
+    "message": "プライベートウィンドウを開く"
+  },
+  "copy": {
+    "message": "診断結果をコピー"
+  },
+  "copied": {
+    "message": "コピーしました"
+  },
+  "hint": {
+    "message": "ログイン状態、Cookie、拡張機能が異なる場合があります。"
+  },
+  "risk": {
+    "message": "ページを再読み込みします。停止はこのプロファイルの全タブに影響します。再生が戻らない場合は直ちに再有効化を試みます。"
+  },
+  "test": {
+    "message": "診断を開始"
+  },
+  "cross": {
+    "message": "有効に戻して再確認"
+  },
+  "fix": {
+    "message": "修復する"
+  },
+  "settings": {
+    "message": "復元して設定を開く"
+  },
+  "allow": {
+    "message": "拡張機能でこのサイトを許可する方法を優先してください。"
+  },
+  "pending": {
+    "message": "$1 は復元待ちです。PlayMend を削除しないでください。"
+  },
+  "first": {
+    "message": "開始"
+  },
+  "stalls": {
+    "message": "停止回数"
+  },
+  "bufferLabel": {
+    "message": "バッファ"
+  },
+  "local": {
+    "message": "端末内で診断"
+  },
+  "normal": {
+    "message": "再生中"
+  },
+  "issue": {
+    "message": "メイン動画の診断"
+  },
+  "resume": {
+    "message": "再生再開"
+  },
+  "busy": {
+    "message": "順番にテスト中…"
+  },
+  "unavailable": {
+    "message": "通常の動画ページを開いてください。"
+  },
+  "settingHelp": {
+    "message": "拡張機能の管理画面で設定を確認してください。"
+  },
+  "light": {
+    "message": "ライト"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "jade": {
+    "message": "翡翠"
+  },
+  "blue": {
+    "message": "青"
+  },
+  "violet": {
+    "message": "紫"
+  },
+  "rose": {
+    "message": "ローズ"
+  },
+  "soundHelp": {
+    "message": "動画を再生し、音量を確認してください。"
+  },
+  "direct": {
+    "message": "動画 URL と応答が一致しました。"
+  },
+  "inferred": {
+    "message": "再生リストの時刻から推定。配信元は未確認です。"
+  },
+  "offline": {
+    "message": "オフラインです。"
+  },
+  "multiple": {
+    "message": "複数の配信元が遅延しています。回線を確認してください。"
+  },
+  "endpoint": {
+    "message": "特定の配信元や経路に問題がある可能性があります。"
+  },
+  "response": {
+    "message": "最初の応答が遅れています。"
+  },
+  "variable": {
+    "message": "応答時間が不安定です。"
+  },
+  "unknown": {
+    "message": "回線とサーバーのどちらが原因か不明です。"
+  },
+  "resumed": {
+    "message": "再生の進行を確認しました。"
+  },
+  "quality": {
+    "message": "画質を一段下げて再試行"
+  },
+  "comparison": {
+    "message": "バッファ $1 → $2 秒、再生は $3 秒進みました。"
+  },
+  "suspect": {
+    "message": "拡張機能が干渉している可能性があります"
+  },
+  "reviewHelp": {
+    "message": "まだ停止していません。確認後、1 つずつテストします。"
+  },
+  "confirmTest": {
+    "message": "確認して順番にテスト"
+  },
+  "cancel": {
+    "message": "戻る"
+  },
+  "candidateCount": {
+    "message": "候補は $1 件です"
+  },
+  "emptyList": {
+    "message": "候補がありません。変更はありません。"
+  },
+  "declined": {
+    "message": "許可されていません。停止していません。"
+  },
+  "changed": {
+    "message": "ページや候補が変わった可能性があります。再確認してください。"
+  },
+  "feedback": {
+    "message": "フィードバック"
+  },
+  "publicNote": {
+    "message": "GitHub の公開フォームを開きます。診断情報は添付されません。個人情報や非公開 URL は記載しないでください。"
+  },
+  "reportBug": {
+    "message": "問題を報告 ↗"
+  },
+  "suggest": {
+    "message": "機能を提案 ↗"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "auto": {
+    "message": "ブラウザーに合わせる"
+  },
+  "demo": {
+    "message": "デモ"
+  },
+  "example": {
+    "message": "例"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Chẩn đoán và khắc phục lỗi phát video, tải chậm và gián đoạn."
+  },
+  "absent": {
+    "message": "Cuộn đến video chính."
+  },
+  "reload": {
+    "message": "Thẻ này được mở trước khi cài đặt hoặc cập nhật PlayMend. Hãy tải lại để chẩn đoán. Nội dung chưa lưu có thể bị mất."
+  },
+  "reloadTab": {
+    "message": "Tải lại thẻ này"
+  },
+  "idle": {
+    "message": "Nhấn phát để bắt đầu."
+  },
+  "ok": {
+    "message": "Video phát bình thường"
+  },
+  "denied": {
+    "message": "Bị từ chối truy cập (403). Kiểm tra đăng nhập và quyền xem."
+  },
+  "missing": {
+    "message": "Không tìm thấy video (404/410). Kiểm tra liên kết."
+  },
+  "server": {
+    "message": "Lỗi máy chủ (5xx). Hãy thử lại sau."
+  },
+  "slow": {
+    "message": "Khởi động chậm. Có thể do mạng hoặc máy chủ."
+  },
+  "network": {
+    "message": "Kết nối thất bại. Kiểm tra mạng, DNS hoặc VPN."
+  },
+  "buffer": {
+    "message": "Hết bộ đệm. Giảm chất lượng hoặc đổi mạng."
+  },
+  "decode": {
+    "message": "Lỗi giải mã hoặc hiển thị. Kiểm tra tăng tốc đồ họa."
+  },
+  "overlay": {
+    "message": "Lớp trong suốt có thể che nút điều khiển."
+  },
+  "muted": {
+    "message": "Video bị tắt tiếng hoặc âm lượng bằng 0."
+  },
+  "retry": {
+    "message": "Video bị dừng. Thử phát lại không tiếng."
+  },
+  "blocked": {
+    "message": "Sau khi được cấp quyền, công cụ lọc tiện ích theo quyền truy cập và khả năng chặn. Xem danh sách trước khi thử."
+  },
+  "testing": {
+    "message": "Tạm tắt $1 trên mọi thẻ của hồ sơ này."
+  },
+  "success": {
+    "message": "Video phát lại. $1 có thể gây nhiễu nên đã tạm tắt. Công cụ sẽ thử bật lại khi bạn rời trang."
+  },
+  "restored": {
+    "message": "Đã bật lại $1."
+  },
+  "failed": {
+    "message": "Không bật lại được $1. Hãy bật ngay trong mục Tiện ích."
+  },
+  "restore": {
+    "message": "Bật lại ngay"
+  },
+  "none": {
+    "message": "Chưa tìm thấy tiện ích gây lỗi."
+  },
+  "uncertain": {
+    "message": "Không tái hiện được lỗi. Tiện ích vẫn bật."
+  },
+  "problem": {
+    "message": "Kiểm tra quyền và trạng thái phát."
+  },
+  "fixed": {
+    "message": "Đã điều chỉnh."
+  },
+  "playingMuted": {
+    "message": "Đang phát không tiếng. Bật âm thanh trong trình phát."
+  },
+  "check": {
+    "message": "Kiểm tra lại"
+  },
+  "progress": {
+    "message": "Đang kiểm tra…"
+  },
+  "tools": {
+    "message": "Tùy chọn khác"
+  },
+  "privateTest": {
+    "message": "Mở cửa sổ riêng tư"
+  },
+  "copy": {
+    "message": "Sao chép tóm tắt"
+  },
+  "copied": {
+    "message": "Đã sao chép"
+  },
+  "hint": {
+    "message": "Đăng nhập, cookie và tiện ích có thể khác trong cửa sổ riêng tư."
+  },
+  "risk": {
+    "message": "Trang sẽ tải lại. Việc tạm tắt ảnh hưởng mọi thẻ của hồ sơ. Nếu video vẫn dừng, công cụ sẽ thử bật lại tiện ích ngay."
+  },
+  "test": {
+    "message": "Bắt đầu kiểm tra"
+  },
+  "cross": {
+    "message": "Thử lại khi bật tiện ích"
+  },
+  "fix": {
+    "message": "Khắc phục ngay"
+  },
+  "settings": {
+    "message": "Bật lại và mở cài đặt"
+  },
+  "allow": {
+    "message": "Ưu tiên cho phép trang này trong tiện ích."
+  },
+  "pending": {
+    "message": "Cần bật lại $1. Đừng gỡ PlayMend."
+  },
+  "first": {
+    "message": "Bắt đầu"
+  },
+  "stalls": {
+    "message": "Số lần dừng"
+  },
+  "bufferLabel": {
+    "message": "Bộ đệm"
+  },
+  "local": {
+    "message": "Chỉ trên thiết bị"
+  },
+  "normal": {
+    "message": "Đang phát"
+  },
+  "issue": {
+    "message": "Video chính"
+  },
+  "resume": {
+    "message": "Đã phát lại"
+  },
+  "busy": {
+    "message": "Đang thử từng tiện ích…"
+  },
+  "unavailable": {
+    "message": "Mở trang video thông thường."
+  },
+  "settingHelp": {
+    "message": "Xem tùy chọn trong trình quản lý tiện ích."
+  },
+  "light": {
+    "message": "Sáng"
+  },
+  "dark": {
+    "message": "Tối"
+  },
+  "jade": {
+    "message": "Xanh ngọc"
+  },
+  "blue": {
+    "message": "Xanh lam"
+  },
+  "violet": {
+    "message": "Tím"
+  },
+  "rose": {
+    "message": "Hồng"
+  },
+  "soundHelp": {
+    "message": "Nhấn phát và kiểm tra âm lượng."
+  },
+  "direct": {
+    "message": "Phản hồi khớp URL video."
+  },
+  "inferred": {
+    "message": "Ước tính theo thời gian danh sách phát. Chưa rõ nguồn."
+  },
+  "offline": {
+    "message": "Trình duyệt ngoại tuyến."
+  },
+  "multiple": {
+    "message": "Nhiều nguồn chậm. Kiểm tra mạng."
+  },
+  "endpoint": {
+    "message": "Có thể lỗi ở máy chủ hoặc đường truyền cụ thể."
+  },
+  "response": {
+    "message": "Phản hồi đầu tiên chậm."
+  },
+  "variable": {
+    "message": "Thời gian phản hồi không ổn định."
+  },
+  "unknown": {
+    "message": "Chưa phân biệt được lỗi mạng hay máy chủ."
+  },
+  "resumed": {
+    "message": "Đã xác nhận video tiếp tục phát."
+  },
+  "quality": {
+    "message": "Giảm chất lượng và thử lại"
+  },
+  "comparison": {
+    "message": "Bộ đệm $1 → $2 giây. Đã phát thêm $3 giây."
+  },
+  "suspect": {
+    "message": "Tiện ích có thể gây nhiễu"
+  },
+  "reviewHelp": {
+    "message": "Chưa tắt tiện ích nào. Xác nhận để thử lần lượt."
+  },
+  "confirmTest": {
+    "message": "Xác nhận và thử lần lượt"
+  },
+  "cancel": {
+    "message": "Quay lại"
+  },
+  "candidateCount": {
+    "message": "Tiện ích cần kiểm tra ($1)"
+  },
+  "emptyList": {
+    "message": "Không có tiện ích phù hợp. Không thay đổi gì."
+  },
+  "declined": {
+    "message": "Chưa cấp quyền. Không tắt tiện ích nào."
+  },
+  "changed": {
+    "message": "Trang hoặc danh sách có thể đã đổi. Hãy kiểm tra lại."
+  },
+  "feedback": {
+    "message": "Phản hồi"
+  },
+  "publicNote": {
+    "message": "Mở biểu mẫu GitHub công khai, không đính kèm chẩn đoán. Đừng nhập liên kết riêng hay dữ liệu cá nhân."
+  },
+  "reportBug": {
+    "message": "Báo lỗi ↗"
+  },
+  "suggest": {
+    "message": "Đề xuất tính năng ↗"
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "auto": {
+    "message": "Theo trình duyệt"
+  },
+  "demo": {
+    "message": "Mô phỏng"
+  },
+  "example": {
+    "message": "Ví dụ"
+  }
+}

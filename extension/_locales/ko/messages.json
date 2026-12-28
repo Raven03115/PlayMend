@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "동영상 재생 오류, 느린 로딩 및 버퍼링 문제를 진단하고 해결합니다."
+  },
+  "absent": {
+    "message": "주 동영상이 보이지 않습니다. 플레이어로 스크롤하세요."
+  },
+  "reload": {
+    "message": "이 탭은 PlayMend 설치 또는 업데이트 전에 열렸습니다. 진단하려면 새로고침하세요. 저장하지 않은 입력은 사라질 수 있습니다."
+  },
+  "reloadTab": {
+    "message": "이 탭 새로고침"
+  },
+  "idle": {
+    "message": "재생을 눌러 주세요."
+  },
+  "ok": {
+    "message": "정상 재생 중"
+  },
+  "denied": {
+    "message": "접근 거부(403). 로그인과 시청 권한을 확인하세요."
+  },
+  "missing": {
+    "message": "동영상 없음(404/410). 링크를 확인하세요."
+  },
+  "server": {
+    "message": "서버 오류(5xx). 나중에 다시 시도하세요."
+  },
+  "slow": {
+    "message": "시작이 느립니다. 서버나 네트워크 지연일 수 있습니다."
+  },
+  "network": {
+    "message": "연결 실패. 네트워크, DNS, VPN을 확인하세요."
+  },
+  "buffer": {
+    "message": "버퍼가 비었습니다. 화질을 낮추거나 네트워크를 변경하세요."
+  },
+  "decode": {
+    "message": "디코딩 또는 화면 오류입니다. 그래픽 가속을 확인하세요."
+  },
+  "overlay": {
+    "message": "투명한 요소가 조작을 막고 있을 수 있습니다."
+  },
+  "muted": {
+    "message": "음소거 상태이거나 볼륨이 0입니다."
+  },
+  "retry": {
+    "message": "재생이 중단되었습니다. 음소거로 다시 시도하세요."
+  },
+  "blocked": {
+    "message": "승인 후 사이트 접근 및 차단 권한으로 후보를 추립니다. 테스트 전에 목록을 확인하세요."
+  },
+  "testing": {
+    "message": "이 프로필의 모든 탭에서 $1 사용을 중지합니다."
+  },
+  "success": {
+    "message": "재생이 다시 시작되었습니다. 원인으로 추정되는 $1 사용을 중지했습니다. 사이트를 떠날 때 복원을 시도합니다."
+  },
+  "restored": {
+    "message": "$1 복원 완료"
+  },
+  "failed": {
+    "message": "$1 복원 실패. 확장 관리에서 즉시 직접 켜 주세요."
+  },
+  "restore": {
+    "message": "지금 복원"
+  },
+  "none": {
+    "message": "간섭하는 확장 프로그램을 찾지 못했습니다."
+  },
+  "uncertain": {
+    "message": "재현되지 않아 켜 둡니다."
+  },
+  "problem": {
+    "message": "권한과 재생 상태를 확인하세요."
+  },
+  "fixed": {
+    "message": "조정 완료"
+  },
+  "playingMuted": {
+    "message": "음소거 재생 중입니다. 플레이어에서 소리를 켜세요."
+  },
+  "check": {
+    "message": "다시 확인"
+  },
+  "progress": {
+    "message": "확인 중…"
+  },
+  "tools": {
+    "message": "고급 진단"
+  },
+  "privateTest": {
+    "message": "시크릿 창 열기"
+  },
+  "copy": {
+    "message": "진단 요약 복사"
+  },
+  "copied": {
+    "message": "복사 완료"
+  },
+  "hint": {
+    "message": "로그인 상태, 쿠키 및 확장 프로그램이 다를 수 있습니다."
+  },
+  "risk": {
+    "message": "페이지를 새로 고칩니다. 사용 중지는 이 프로필의 모든 탭에 적용됩니다. 재생이 복구되지 않으면 즉시 다시 켜기를 시도합니다."
+  },
+  "test": {
+    "message": "스마트 진단 시작"
+  },
+  "cross": {
+    "message": "다시 켜고 확인"
+  },
+  "fix": {
+    "message": "지금 복구"
+  },
+  "settings": {
+    "message": "복원 후 설정 열기"
+  },
+  "allow": {
+    "message": "먼저 확장 프로그램에서 이 사이트를 허용해 보세요."
+  },
+  "pending": {
+    "message": "$1 복원 대기 중입니다. PlayMend를 삭제하지 마세요."
+  },
+  "first": {
+    "message": "시작"
+  },
+  "stalls": {
+    "message": "중단"
+  },
+  "bufferLabel": {
+    "message": "버퍼"
+  },
+  "local": {
+    "message": "기기 내 진단"
+  },
+  "normal": {
+    "message": "재생 중"
+  },
+  "issue": {
+    "message": "주 동영상 진단"
+  },
+  "resume": {
+    "message": "재생 재개"
+  },
+  "busy": {
+    "message": "하나씩 테스트 중…"
+  },
+  "unavailable": {
+    "message": "일반 동영상 페이지를 여세요."
+  },
+  "settingHelp": {
+    "message": "확장 관리에서 옵션을 확인하세요."
+  },
+  "light": {
+    "message": "밝게"
+  },
+  "dark": {
+    "message": "어둡게"
+  },
+  "jade": {
+    "message": "청록"
+  },
+  "blue": {
+    "message": "파랑"
+  },
+  "violet": {
+    "message": "보라"
+  },
+  "rose": {
+    "message": "장미색"
+  },
+  "soundHelp": {
+    "message": "플레이어에서 재생을 누르고 음량을 확인하세요."
+  },
+  "direct": {
+    "message": "동영상 URL과 응답이 일치합니다."
+  },
+  "inferred": {
+    "message": "재생 목록 시각에 따른 추정입니다. 출처는 미확인입니다."
+  },
+  "offline": {
+    "message": "오프라인입니다."
+  },
+  "multiple": {
+    "message": "여러 소스가 느립니다. 네트워크를 확인하세요."
+  },
+  "endpoint": {
+    "message": "특정 미디어 서버 또는 경로 문제일 수 있습니다."
+  },
+  "response": {
+    "message": "첫 응답이 느립니다."
+  },
+  "variable": {
+    "message": "응답 시간이 불안정합니다."
+  },
+  "unknown": {
+    "message": "서버와 네트워크 중 원인을 구분할 수 없습니다."
+  },
+  "resumed": {
+    "message": "재생 진행 확인 완료"
+  },
+  "quality": {
+    "message": "화질을 한 단계 낮춰 재시도"
+  },
+  "comparison": {
+    "message": "버퍼 $1 → $2초, 재생 $3초 진행."
+  },
+  "suspect": {
+    "message": "확장 프로그램 간섭 의심"
+  },
+  "reviewHelp": {
+    "message": "아직 중지한 항목이 없습니다. 확인하면 하나씩 테스트합니다."
+  },
+  "confirmTest": {
+    "message": "확인 후 순서대로 테스트"
+  },
+  "cancel": {
+    "message": "뒤로"
+  },
+  "candidateCount": {
+    "message": "후보 $1개"
+  },
+  "emptyList": {
+    "message": "해당 항목이 없어 변경하지 않았습니다."
+  },
+  "declined": {
+    "message": "권한이 없어 중지하지 않았습니다."
+  },
+  "changed": {
+    "message": "페이지나 목록이 변경되었을 수 있습니다. 다시 확인하세요."
+  },
+  "feedback": {
+    "message": "의견 보내기"
+  },
+  "publicNote": {
+    "message": "공개 GitHub 양식을 엽니다. 진단 자료는 첨부되지 않습니다. 비공개 URL이나 개인정보를 적지 마세요."
+  },
+  "reportBug": {
+    "message": "문제 신고 ↗"
+  },
+  "suggest": {
+    "message": "기능 제안 ↗"
+  },
+  "language": {
+    "message": "언어"
+  },
+  "auto": {
+    "message": "브라우저 설정 따르기"
+  },
+  "demo": {
+    "message": "모의 상황"
+  },
+  "example": {
+    "message": "예시"
+  }
+}

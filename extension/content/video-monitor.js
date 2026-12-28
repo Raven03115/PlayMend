@@ -1,7 +1,8 @@
 (() => {
   const stats = new WeakMap(), ids = new WeakMap()
   let serial = 0, timer, toast, glFailed = false
-  const send = data => chrome.runtime.sendMessage(data).catch(() => {})
+  // After an extension update this copy is orphaned and sendMessage throws.
+  const send = data => {try {chrome.runtime.sendMessage(data).catch(() => {})} catch {}}
   const msg = key => chrome.i18n.getMessage(key)
   const videos = () => [...document.querySelectorAll('video')]
   function state(v) {
@@ -103,10 +104,11 @@
     const root=box.attachShadow({mode:'closed'})
     const panel=document.createElement('div')
     panel.style.cssText='background:#102b37;color:white;padding:18px;border-radius:14px;max-width:310px;font:15px/1.6 system-ui;box-shadow:0 5px 25px #0004'
+    panel.dir=m.dir || 'auto'
     panel.textContent=m.text
     if(m.restore) {
       const button=document.createElement('button')
-      button.textContent=msg('restore')
+      button.textContent=m.restoreLabel || msg('restore')
       button.style.cssText='display:block;margin-top:12px;padding:8px 16px;background:#99f0cf;border:0;border-radius:8px;cursor:pointer'
       button.onclick=e=>{if(e.isTrusted) send({op:'restore'})}
       panel.append(button)
@@ -170,6 +172,7 @@
   }
   chrome.runtime.onMessage.addListener((m,_,reply)=>{
     if(m.op==='scan') report()
+    if(m.op==='ping') reply(true)
     if(m.op==='notice') notice(m)
     if(m.op!=='fix') return
     const v=videos().find(v=>ids.get(v)===m.id)

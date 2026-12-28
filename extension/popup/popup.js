@@ -1,11 +1,10 @@
+import { languages, translation } from '../language.js'
 const $=id=>document.getElementById(id)
-const t=(id,value)=>chrome.i18n.getMessage(id,value)
+let t, updateTheme
 let tab, state, review
 const send=op=>chrome.runtime.sendMessage({op,tab:tab.id,approved:op==='test'?review:undefined})
 const status=key=>document.querySelector('output').textContent=key?t(key):''
-document.title=t('title')
-document.documentElement.lang=chrome.i18n.getUILanguage()
-document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t))
+
 
 function themes(storage) {
   const root=document.documentElement
@@ -20,6 +19,7 @@ function themes(storage) {
       button.setAttribute('aria-pressed',String(key===theme.mode || key===theme.color))
     }
   }
+  updateTheme=draw
   draw()
   storage?.get('theme').then(({theme:saved})=>{
     if(saved) {theme=saved;draw()}
@@ -29,6 +29,36 @@ function themes(storage) {
     draw()
     storage?.set({theme}).catch(()=>status('problem'))
   }
+}
+function languagePicker(choice) {
+  const select=$('language')
+  for(const [key,label] of Object.entries({auto:'',...languages})) select.add(new Option(label,key))
+  select.value=Object.hasOwn(languages,choice)?choice:'auto'
+  let saved=select.value
+  select.onchange=async()=>{
+    const value=select.value
+    try {
+      const next=await translation(value)
+      if(select.value!==value) return
+      await saveChoice(value)
+      saved=value
+      if(select.value!==value) return
+      applyLanguage(next)
+      if(state) render(state)
+    } catch {if(select.value===value){select.value=saved;status('problem')}}
+  }
+}
+function applyLanguage({locale,dir,t:translate}) {
+  t=translate
+  document.title=t('title')
+  document.documentElement.lang=locale.replace('_','-')
+  document.documentElement.dir=dir
+  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t))
+  $('language').options[0].text=t('auto')
+  $('language').setAttribute('aria-label',t('language'))
+  $('globe').title=t('language')+' · '+languages[locale]
+  updateTheme?.()
+  document.querySelector('output').textContent=''
 }
 function render(data) {
   state=data
@@ -41,7 +71,7 @@ function render(data) {
   $('hint').textContent=data.hint?t(data.hint):''
   $('comparison').hidden=!data.comparison || !!name
   $('comparison').textContent=data.comparison?t('comparison',data.comparison):''
-  $('fix').textContent=t(data.fixing?'progress':data.quality?'quality':'fix')
+  $('fix').textContent=t(data.fixing?'progress':code==='reload'?'reloadTab':data.quality?'quality':'fix')
   const blocked=code==='blocked' && !busy && !name
   if(!blocked) review=null
   const entries=review?.entries
@@ -62,7 +92,7 @@ function render(data) {
       return li
     }))
   }
-  $('fix').hidden=busy || !!name || !['retry','overlay','muted','buffer'].includes(code)
+  $('fix').hidden=busy || !!name || !['retry','overlay','muted','buffer','reload'].includes(code)
   $('restore').hidden=!name && !busy
   $('options').hidden=!canCross || busy
   $('cross').hidden=!canCross
@@ -102,11 +132,15 @@ async function action(id) {
     if(!ok) status('changed')
     return refresh()
   }
+  if(id==='fix' && state.code==='reload') {
+    await chrome.tabs.reload(tab.id)
+    return refresh()
+  }
   const sound=id==='fix' && state.code==='muted'
   if(id!=='check' && !await send(id)) status(sound?'soundHelp':'problem')
   await refresh()
 }
-themes(chrome.storage.local)
+const saveChoice=language=>chrome.storage.local.set({language})
 document.querySelectorAll('button[id]').forEach(button=>{
   button.onclick=async()=>{
     button.disabled=true
@@ -115,8 +149,13 @@ document.querySelectorAll('button[id]').forEach(button=>{
   }
 })
 async function init() {
+  const {language}=await chrome.storage.local.get('language')
+  languagePicker(language)
+  applyLanguage(await translation(language))
+  themes(chrome.storage.local)
   ;[tab]=await chrome.tabs.query({active:true,currentWindow:true})
   await refresh()
-  setInterval(()=>refresh('state').catch(()=>status('problem')),1000)
+  // Keep looking for the page while there is no video to describe yet.
+  setInterval(()=>refresh(['absent','reload','unavailable'].includes(state?.code)?'scan':'state').catch(()=>status('problem')),1000)
 }
-init().catch(()=>status('unavailable'))
+init().catch(()=>{t ||= key=>chrome.i18n.getMessage(key);status('unavailable')})

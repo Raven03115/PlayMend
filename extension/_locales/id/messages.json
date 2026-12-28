@@ -1,0 +1,260 @@
+{
+  "title": {
+    "message": "PlayMend"
+  },
+  "description": {
+    "message": "Diagnosis dan perbaikan masalah pemutaran, awal lambat, dan buffering."
+  },
+  "absent": {
+    "message": "Gulir ke video utama."
+  },
+  "reload": {
+    "message": "Tab ini dibuka sebelum PlayMend dipasang atau diperbarui. Muat ulang untuk mendiagnosis. Isian yang belum disimpan mungkin hilang."
+  },
+  "reloadTab": {
+    "message": "Muat ulang tab ini"
+  },
+  "idle": {
+    "message": "Tekan putar untuk memulai."
+  },
+  "ok": {
+    "message": "Pemutaran normal"
+  },
+  "denied": {
+    "message": "Akses ditolak (403). Periksa login dan izin menonton."
+  },
+  "missing": {
+    "message": "Video tidak ditemukan (404/410). Periksa tautan."
+  },
+  "server": {
+    "message": "Kesalahan server (5xx). Coba lagi nanti."
+  },
+  "slow": {
+    "message": "Awal lambat. Jaringan atau server mungkin terlambat merespons."
+  },
+  "network": {
+    "message": "Koneksi gagal. Periksa jaringan, DNS, atau VPN."
+  },
+  "buffer": {
+    "message": "Buffer kosong. Turunkan kualitas atau ganti jaringan."
+  },
+  "decode": {
+    "message": "Masalah dekode atau tampilan. Periksa akselerasi grafis."
+  },
+  "overlay": {
+    "message": "Lapisan transparan mungkin menghalangi kontrol."
+  },
+  "muted": {
+    "message": "Audio dibisukan atau volume nol."
+  },
+  "retry": {
+    "message": "Video terhenti. Coba lagi tanpa suara."
+  },
+  "blocked": {
+    "message": "Setelah diizinkan, ekstensi disaring menurut akses situs dan kemampuan memblokir. Tinjau daftar sebelum menguji."
+  },
+  "testing": {
+    "message": "Menonaktifkan $1 di semua tab profil ini."
+  },
+  "success": {
+    "message": "Video diputar kembali. $1 mungkin mengganggu dan dinonaktifkan sementara. Kami akan mencoba mengaktifkannya saat Anda meninggalkan situs."
+  },
+  "restored": {
+    "message": "$1 aktif kembali."
+  },
+  "failed": {
+    "message": "Gagal mengaktifkan $1. Segera aktifkan secara manual di Ekstensi."
+  },
+  "restore": {
+    "message": "Aktifkan sekarang"
+  },
+  "none": {
+    "message": "Tidak ditemukan gangguan ekstensi."
+  },
+  "uncertain": {
+    "message": "Blokir tidak terulang. Ekstensi tetap aktif."
+  },
+  "problem": {
+    "message": "Periksa izin dan pemutaran."
+  },
+  "fixed": {
+    "message": "Penyesuaian diterapkan."
+  },
+  "playingMuted": {
+    "message": "Video tanpa suara. Aktifkan suara di pemutar."
+  },
+  "check": {
+    "message": "Periksa lagi"
+  },
+  "progress": {
+    "message": "Memeriksa…"
+  },
+  "tools": {
+    "message": "Opsi lanjutan"
+  },
+  "privateTest": {
+    "message": "Buka jendela privat"
+  },
+  "copy": {
+    "message": "Salin ringkasan"
+  },
+  "copied": {
+    "message": "Ringkasan disalin"
+  },
+  "hint": {
+    "message": "Login, cookie, dan ekstensi mungkin berbeda dalam mode privat."
+  },
+  "risk": {
+    "message": "Halaman dimuat ulang. Semua tab profil ini terpengaruh. Jika video tetap berhenti, ekstensi akan segera dicoba diaktifkan kembali."
+  },
+  "test": {
+    "message": "Mulai diagnosis"
+  },
+  "cross": {
+    "message": "Uji ulang dengan ekstensi aktif"
+  },
+  "fix": {
+    "message": "Perbaiki"
+  },
+  "settings": {
+    "message": "Aktifkan dan buka setelan"
+  },
+  "allow": {
+    "message": "Coba izinkan situs ini di ekstensi terlebih dahulu."
+  },
+  "pending": {
+    "message": "$1 perlu diaktifkan kembali. Jangan hapus PlayMend."
+  },
+  "first": {
+    "message": "Mulai"
+  },
+  "stalls": {
+    "message": "Jeda"
+  },
+  "bufferLabel": {
+    "message": "Buffer"
+  },
+  "local": {
+    "message": "Hanya di perangkat"
+  },
+  "normal": {
+    "message": "Diputar"
+  },
+  "issue": {
+    "message": "Video utama"
+  },
+  "resume": {
+    "message": "Video diputar kembali"
+  },
+  "busy": {
+    "message": "Menguji satu per satu…"
+  },
+  "unavailable": {
+    "message": "Buka halaman video biasa."
+  },
+  "settingHelp": {
+    "message": "Periksa opsi di pengelola ekstensi."
+  },
+  "light": {
+    "message": "Terang"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "jade": {
+    "message": "Giok"
+  },
+  "blue": {
+    "message": "Biru"
+  },
+  "violet": {
+    "message": "Ungu"
+  },
+  "rose": {
+    "message": "Merah muda"
+  },
+  "soundHelp": {
+    "message": "Tekan putar dan periksa volume."
+  },
+  "direct": {
+    "message": "Respons cocok dengan URL video."
+  },
+  "inferred": {
+    "message": "Perkiraan dari waktu daftar putar. Sumber belum pasti."
+  },
+  "offline": {
+    "message": "Browser luring."
+  },
+  "multiple": {
+    "message": "Beberapa sumber lambat. Periksa jaringan."
+  },
+  "endpoint": {
+    "message": "Salah satu server atau jalur mungkin terganggu."
+  },
+  "response": {
+    "message": "Respons awal lambat."
+  },
+  "variable": {
+    "message": "Waktu respons tidak stabil."
+  },
+  "unknown": {
+    "message": "Belum jelas apakah kendala berasal dari jaringan atau server."
+  },
+  "resumed": {
+    "message": "Pemutaran berlanjut."
+  },
+  "quality": {
+    "message": "Turunkan kualitas dan coba lagi"
+  },
+  "comparison": {
+    "message": "Buffer $1 → $2 dtk. Video maju $3 dtk."
+  },
+  "suspect": {
+    "message": "Ekstensi mungkin mengganggu"
+  },
+  "reviewHelp": {
+    "message": "Belum ada yang dinonaktifkan. Konfirmasi untuk menguji satu per satu."
+  },
+  "confirmTest": {
+    "message": "Konfirmasi dan uji satu per satu"
+  },
+  "cancel": {
+    "message": "Kembali"
+  },
+  "candidateCount": {
+    "message": "Kandidat ekstensi ($1)"
+  },
+  "emptyList": {
+    "message": "Tidak ada kandidat. Tidak ada perubahan."
+  },
+  "declined": {
+    "message": "Izin ditolak. Tidak ada yang dinonaktifkan."
+  },
+  "changed": {
+    "message": "Halaman atau daftar mungkin berubah. Periksa lagi."
+  },
+  "feedback": {
+    "message": "Masukan"
+  },
+  "publicNote": {
+    "message": "Formulir GitHub bersifat publik. Diagnosis tidak dilampirkan. Hindari tautan pribadi dan data diri."
+  },
+  "reportBug": {
+    "message": "Laporkan masalah ↗"
+  },
+  "suggest": {
+    "message": "Usulkan fitur ↗"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "auto": {
+    "message": "Ikuti browser"
+  },
+  "demo": {
+    "message": "Simulasi"
+  },
+  "example": {
+    "message": "Contoh"
+  }
+}

@@ -8,6 +8,12 @@
   "absent": {
     "message": "未找到可見的主影片。請將播放器捲到畫面中。"
   },
+  "reload": {
+    "message": "這個分頁在 PlayMend 安裝或更新前就已開啟，尚無法診斷。請重新整理，未送出的內容可能會遺失。"
+  },
+  "reloadTab": {
+    "message": "重新整理此分頁"
+  },
   "idle": {
     "message": "尚未起播，請先按影片的播放鍵。"
   },
@@ -238,5 +244,17 @@
   },
   "suggest": {
     "message": "提出建議 ↗"
+  },
+  "language": {
+    "message": "語言"
+  },
+  "auto": {
+    "message": "跟隨瀏覽器"
+  },
+  "demo": {
+    "message": "模擬情境"
+  },
+  "example": {
+    "message": "範例"
   }
 }

@@ -8,6 +8,12 @@
   "absent": {
     "message": "No main video in view. Scroll to the player."
   },
+  "reload": {
+    "message": "This tab was open before PlayMend was installed or updated. Refresh it to diagnose. Unsaved input may be lost."
+  },
+  "reloadTab": {
+    "message": "Refresh this tab"
+  },
   "idle": {
     "message": "Press play to begin checking."
   },
@@ -117,7 +123,7 @@
     "message": "Prefer adding this site to the extension’s allowlist."
   },
   "pending": {
-    "message": "$1 needs restoration. Keep Doctor installed."
+    "message": "$1 needs restoration. Keep PlayMend installed."
   },
   "first": {
     "message": "Start"
@@ -238,5 +244,17 @@
   },
   "suggest": {
     "message": "Suggest a feature ↗"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "auto": {
+    "message": "Follow browser"
+  },
+  "demo": {
+    "message": "Simulation"
+  },
+  "example": {
+    "message": "Example"
   }
 }

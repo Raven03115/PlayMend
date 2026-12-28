@@ -17,8 +17,8 @@ button:hover{filter:brightness(.92)}
 button:disabled{opacity:.6;cursor:wait}
 button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 #check,#modes button,#palette button{width:auto;margin:0;padding:6px;background:transparent;color:var(--sub)}
-#check,#modes,#palette{margin-left:auto;font-size:14px}
-#check{color:var(--accent);padding-right:0}
+#check,#modes,#palette{margin-inline-start:auto;font-size:14px}
+#check{color:var(--accent);padding-inline-end:0}
 #modes{gap:3px}
 svg{display:block;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
 #modes [aria-pressed=true]{background:var(--accent);color:var(--bg)}
@@ -37,6 +37,15 @@ footer{margin-top:18px}
 #palette button:after{content:"";display:block;border-radius:50%;width:17px;height:17px;background:var(--accent)}
 #palette [aria-pressed=true]{outline:2px solid var(--accent);border-radius:50%}
 
-#review{margin-top:16px}#names{margin:6px 0;padding-left:24px;overflow-wrap:anywhere}#names li::marker{color:var(--accent);font-weight:600}
+#review{margin-top:16px}#names{margin:6px 0;padding-inline-start:24px;overflow-wrap:anywhere}#names li::marker{color:var(--accent);font-weight:600}
 
 #feedback a{display:inline-block;color:var(--accent);font-weight:600;padding:9px 16px 4px 0;text-underline-offset:3px}
+
+#globe{position:relative;padding:6px;display:flex;color:var(--accent);border-radius:9px}
+#globe:hover,#globe:focus-within{outline:2px solid var(--accent)}
+#language{cursor:pointer;position:absolute;inset:0;width:100%;height:100%;opacity:0}
+#language option{font:15px system-ui;background:var(--bg);color:var(--ink)}
+#check{flex-shrink:0;max-width:40%}
+h1,button,summary,footer span{overflow-wrap:anywhere}
+#palette{flex-shrink:0}
+:root[dir=rtl] #comparison{unicode-bidi:isolate}
